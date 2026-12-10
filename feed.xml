@@ -1,0 +1,2051 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Ads formatVersion="3" target="Avito.ru">
+  <Ad>
+    <Id>KP-ES-01-V3</Id>
+    <DateBegin>2026-12-11T09:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Лыжный спорт</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+      <Option>Для детей</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Новички</Option>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Краснодарский край, Сочи, с. Эстосадок, наб. Лаванда, 2</Address>
+    <Title>Инструктор горные лыжи Роза Хутор без очереди</Title>
+    <Description>Поставим на горные лыжи уверенно и без страха на трассах Розы Хутор — в комфортном темпе и с приоритетным проходом на подъёмники без очередей.
+
+Мы — официальная служба «Белый Склон» (команда аккредитованных инструкторов НЛИ, официальное ИП с чеком). Не нужно искать свободное окно у одного частника — подбираем тренера под ваш день, уровень и задачи.
+
+Как строится занятие на Розе Хутор:
+• Пошаговая методика НЛИ: правильная стойка, контроль скорости, уверенные повороты на зелёных и синих склонах.
+• Проходим турникеты канатных дорог без очереди — всё время урока тратим на реальное катание.
+• Разбираем ошибки прямо на склоне, помогаем с подбором ботинок и маршрута по уровню.
+• Работаем со взрослыми с нуля и продолжающими, а также с детьми от 6 лет.
+
+Актуальные тарифы — Роза Хутор (Базовый сезон):
+• Индивидуально (1 чел.): 1 час — 6 200 ₽, 2 часа — 10 900 ₽, 3 часа — 15 900 ₽.
+• Парное (2 чел., 2ч): 14 200 ₽; мини-группа 3 чел. (2ч) — 16 200 ₽.
+• Групповые занятия (2ч): от 4 500 ₽ (14:00/19:00) и 5 200 ₽ (09:00).
+• ВИП-инструктор (2ч, карвинг/фристайл): от 14 200 ₽; Личный гид (6ч) — от 35 000 ₽.
+
+Партнёрские привилегии для наших гостей в Красной Поляне:
+• Скидка на партнёрские отели 5★ в Красной Поляне и Эсто-Садке: 5% при заказе инструктора, 5% при заказе проката снаряжения, и максимальные 10% при заказе инструктора и проката вместе (экономия на отеле фактически окупает обучение!).
+• Скидка 10% в нашем партнёрском прокате снаряжения в Красной Поляне.
+• При катании в другие дни на Курорте Красная Поляна или Газпром Поляне — доступна скидка около 12% на ски-пассы этих курортов (при аренде снаряжения в нашем прокате).
+• Организуем семейный отдых и корпоративные выезды «под ключ» по договору от ИП с чеком.
+
+Напишите в чат Авито даты, время и ваш опыт — за 5 минут подтвердим свободного инструктора НЛИ на Розе Хутор и рассчитаем комбо-экономию!</Description>
+    <Price>4500</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Групповое занятие</ServiceName>
+        <ServicePrice>4500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>6200</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
+        <ServicePrice>10900</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
+        <ServicePrice>14200</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>ВИП-инструктор (2ч карвинг/фристайл)</ServiceTitle>
+        <ServicePrice>14200</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Личный гид (6 часов)</ServiceTitle>
+        <ServicePrice>35000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-01-V3_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-01-V3_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-01-V3_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-01-V3_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>KP-ES-02-V2</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Сноуборд</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+      <Option>Для детей</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Новички</Option>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Краснодарский край, Сочи, с. Эстосадок, ул. Олимпийская, 35</Address>
+    <Title>Инструктор по сноуборду Роза Хутор без очереди</Title>
+    <Description>Научим кататься на сноуборде мягко и без болезненных падений на склонах Розы Хутор — от первых метров до уверенной перекантовки.
+
+Мы — официальная служба «Белый Склон» (команда аккредитованных инструкторов НЛИ, официальное ИП с чеком). Не нужно искать свободное окно у одного частника — подбираем тренера под ваш день, уровень и задачи.
+
+Что отработаем на тренировке:
+1. Определим ведущую ногу, проверим углы креплений и посадку ботинок.
+2. Освоим безопасное торможение на заднем и переднем канте, плавно свяжем первые дуги.
+3. Пройдём канатные дороги без очередей — в загруженные дни это экономит до 40 минут урока.
+4. Обучаем взрослых любого уровня и подростков/детей от 6 лет.
+
+Актуальные тарифы — Роза Хутор (Базовый сезон):
+• Индивидуально (1 чел.): 1 час — 6 200 ₽, 2 часа — 10 900 ₽, 3 часа — 15 900 ₽.
+• Парное (2 чел., 2ч): 14 200 ₽; мини-группа 3 чел. (2ч) — 16 200 ₽.
+• Групповые занятия (2ч): от 4 500 ₽ (14:00/19:00) и 5 200 ₽ (09:00).
+• ВИП-инструктор (2ч, карвинг/фристайл): от 14 200 ₽; Личный гид (6ч) — от 35 000 ₽.
+
+Партнёрские привилегии для наших гостей в Красной Поляне:
+• Скидка на партнёрские отели 5★ в Красной Поляне и Эсто-Садке: 5% при заказе инструктора, 5% при заказе проката снаряжения, и максимальные 10% при заказе инструктора и проката вместе (экономия на отеле фактически окупает обучение!).
+• Скидка 10% в нашем партнёрском прокате снаряжения в Красной Поляне.
+• При катании в другие дни на Курорте Красная Поляна или Газпром Поляне — доступна скидка около 12% на ски-пассы этих курортов (при аренде снаряжения в нашем прокате).
+• Организуем семейный отдых и корпоративные выезды «под ключ» по договору от ИП с чеком.
+
+Пришлите в чат желаемый день и опыт на доске — оперативно закрепим свободного инструктора по сноуборду на Розе Хутор.</Description>
+    <Price>4500</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Групповое занятие</ServiceName>
+        <ServicePrice>4500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>6200</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
+        <ServicePrice>10900</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
+        <ServicePrice>14200</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>ВИП-инструктор (2ч карвинг/фристайл)</ServiceTitle>
+        <ServicePrice>14200</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Личный гид (6 часов)</ServiceTitle>
+        <ServicePrice>35000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-02-V2_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-02-V2_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-02-V2_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-02-V2_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>KP-ES-04-V2</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Лыжный спорт</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+      <Option>Для детей</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Новички</Option>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Краснодарский край, Сочи, с. Эстосадок, ул. Ачипсинская, 16</Address>
+    <Title>Инструктор горные лыжи Газпром Лаура Альпика</Title>
+    <Description>Ищете опытного инструктора по горным лыжам именно на Газпром Поляне? Широкие трассы Лауры идеальны для спокойного старта, а склоны Альпики — для динамичного прогресса.
+
+Мы — официальная служба «Белый Склон» (команда аккредитованных инструкторов НЛИ, официальное ИП с чеком). Не нужно искать свободное окно у одного частника — подбираем тренера под ваш день, уровень и задачи.
+
+Преимущества уроков на Газпром Поляне:
+— Приоритетный проход на подъёмники без стояния в очередях.
+— Обучение с нуля, коррекция техники, карвинг, занятия с Про- и ТОП-инструкторами категории А.
+— Доступна детская горнолыжная школа (3 часа со снаряжением!) и выгодные абонементы на 3 и 5 занятий.
+— Знаем все связки трасс на Псехако и Альпике, выбираем лучший склон под погоду.
+
+Актуальные тарифы — Газпром Поляна (Лаура / Альпика) (Базовый сезон):
+• Индивидуально (1 чел.): 1 час — 6 200 ₽, 2 часа — 10 500 ₽ (3 занятия — 30 000 ₽).
+• Парное занятие (2 чел., 2 часа): 13 000 ₽.
+• Про-инструктор (2ч): 13 000 ₽ (1 чел.) / 15 000 ₽ (2 чел.); ТОП-инструктор кат. А — от 18 000 ₽.
+• Групповое (от 3 чел.): от 2 400 ₽/час с чел.; Детская школа (3ч со снаряжением) — 8 000 ₽.
+
+Партнёрские привилегии для наших гостей в Красной Поляне:
+• Скидка на партнёрские отели 5★ в Красной Поляне и Эсто-Садке: 5% при заказе инструктора, 5% при заказе проката снаряжения, и максимальные 10% при заказе инструктора и проката вместе (экономия на отеле фактически окупает обучение!).
+• Скидка 10% в нашем партнёрском прокате снаряжения в Красной Поляне.
+• Скидка около 12% на ски-пассы Курорта Красная Поляна и Газпром Поляны — строго при подборе снаряжения в нашем партнёрском прокате.
+• Организуем семейный отдых и корпоративные выезды «под ключ» по договору от ИП с чеком.
+
+Напишите даты визита на Лауру или Альпику — подберём свободного тренера и рассчитаем скидку ~12% на ски-пасс Газпрома.</Description>
+    <Price>2400</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Групповое занятие</ServiceName>
+        <ServicePrice>2400</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>6200</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
+        <ServicePrice>10500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
+        <ServicePrice>13000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>ТОП-инструктор кат. А (2 часа)</ServiceTitle>
+        <ServicePrice>18000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Детская школа (3ч со снаряжением)</ServiceTitle>
+        <ServicePrice>8000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-04-V2_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-04-V2_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-04-V2_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-ES-04-V2_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>KP-KP-01-V2</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Лыжный спорт</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+      <Option>Для детей</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Новички</Option>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Краснодарский край, Сочи, пгт. Красная Поляна, ул. Горная Карусель, 5</Address>
+    <Title>Инструктор по горным лыжам Красная Поляна НЛИ</Title>
+    <Description>Проводим индивидуальные, парные, групповые и вечерние занятия по горным лыжам на Курорте Красная Поляна (Цирк-2, Поляна 960 и учебные выкаты).
+
+Мы — официальная служба «Белый Склон» (команда аккредитованных инструкторов НЛИ, официальное ИП с чеком). Не нужно искать свободное окно у одного частника — подбираем тренера под ваш день, уровень и задачи.
+
+Почему выбирают обучение с нами на Курорте Красная Поляна:
+• Самый выгодный входной прайс в горном кластере и доступное вечернее катание на освещённых трассах.
+• Проход на канатные дороги без очередей вместе с аккредитованным тренером НЛИ.
+• Отдельная методика для новичков, пар и семей с детьми от 6 лет.
+• Пакеты на 3 и 5 дней со сниженной стоимостью часа.
+
+Актуальные тарифы — Курорт Красная Поляна (Базовый сезон):
+• Индивидуально (1 чел.): 1 час — 5 000 ₽, 2 часа — 9 500 ₽ (пакет 3 дня по 2ч — 24 300 ₽).
+• Парное занятие (2 чел.): 1 час — 7 000 ₽, 2 часа — 12 500 ₽.
+• Вечернее катание (2 часа): 1 чел. — 8 000 ₽, 2 чел. — 10 500 ₽.
+• Групповые: «Команда» от 3 чел. — от 2 700 ₽/час с чел.; «Учись катать» (2ч) — 5 250 ₽.
+
+Партнёрские привилегии для наших гостей в Красной Поляне:
+• Скидка на партнёрские отели 5★ в Красной Поляне и Эсто-Садке: 5% при заказе инструктора, 5% при заказе проката снаряжения, и максимальные 10% при заказе инструктора и проката вместе (экономия на отеле фактически окупает обучение!).
+• Скидка 10% в нашем партнёрском прокате снаряжения в Красной Поляне.
+• Скидка около 12% на ски-пассы Курорта Красная Поляна и Газпром Поляны — строго при подборе снаряжения в нашем партнёрском прокате.
+• Организуем семейный отдых и корпоративные выезды «под ключ» по договору от ИП с чеком.
+
+Пишите в сообщения дату и формат урока — быстро закрепим инструктора и подскажем, как сэкономить на прокате, ски-пассе и отеле 5★.</Description>
+    <Price>2700</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Групповое занятие</ServiceName>
+        <ServicePrice>2700</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
+        <ServicePrice>9500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
+        <ServicePrice>12500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Вечернее катание (2 часа)</ServiceTitle>
+        <ServicePrice>8000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KP-01-V2_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KP-01-V2_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KP-01-V2_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KP-01-V2_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>KP-KP-02-V1</Id>
+    <DateBegin>2026-12-13T10:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Сноуборд</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+      <Option>Для детей</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Новички</Option>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Краснодарский край, Сочи, пгт. Красная Поляна, ул. Защитников Кавказа, 77</Address>
+    <Title>Инструктор по сноуборду Красная Поляна НЛИ</Title>
+    <Description>Встаньте на сноуборд на Курорте Красная Поляна легко и уверенно — работаем на дневных и вечерних освещённых склонах с аккредитованными тренерами НЛИ.
+
+Мы — официальная служба «Белый Склон» (команда аккредитованных инструкторов НЛИ, официальное ИП с чеком). Не нужно искать свободное окно у одного частника — подбираем тренера под ваш день, уровень и задачи.
+
+Формат занятий на сноуборде:
+— Ставим правильную стойку и мягкую перекантовку без страха скорости и «ловли канта».
+— Поднимаемся на канатных дорогах без очередей, максимум практики за каждый час.
+— Доступны уроки 1 на 1, парные для двоих и вечерние тренировки на вельвете.
+— Занимаемся со взрослыми и детьми от 6 лет.
+
+Актуальные тарифы — Курорт Красная Поляна (Базовый сезон):
+• Индивидуально (1 чел.): 1 час — 5 000 ₽, 2 часа — 9 500 ₽ (пакет 3 дня по 2ч — 24 300 ₽).
+• Парное занятие (2 чел.): 1 час — 7 000 ₽, 2 часа — 12 500 ₽.
+• Вечернее катание (2 часа): 1 чел. — 8 000 ₽, 2 чел. — 10 500 ₽.
+• Групповые: «Команда» от 3 чел. — от 2 700 ₽/час с чел.; «Учись катать» (2ч) — 5 250 ₽.
+
+Партнёрские привилегии для наших гостей в Красной Поляне:
+• Скидка на партнёрские отели 5★ в Красной Поляне и Эсто-Садке: 5% при заказе инструктора, 5% при заказе проката снаряжения, и максимальные 10% при заказе инструктора и проката вместе (экономия на отеле фактически окупает обучение!).
+• Скидка 10% в нашем партнёрском прокате снаряжения в Красной Поляне.
+• Скидка около 12% на ски-пассы Курорта Красная Поляна и Газпром Поляны — строго при подборе снаряжения в нашем партнёрском прокате.
+• Организуем семейный отдых и корпоративные выезды «под ключ» по договору от ИП с чеком.
+
+Напишите в чат даты и сколько вас человек — подберём инструктора по сноуборду и рассчитаем выгодный комплект с прокатом.</Description>
+    <Price>2700</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Групповое занятие</ServiceName>
+        <ServicePrice>2700</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
+        <ServicePrice>9500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
+        <ServicePrice>12500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Вечернее катание (2 часа)</ServiceTitle>
+        <ServicePrice>8000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KP-02-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KP-02-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KP-02-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KP-02-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>KP-GP-02-V1</Id>
+    <DateBegin>2026-12-13T19:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Сноуборд</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+      <Option>Для детей</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Новички</Option>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Краснодарский край, Сочи, с. Эстосадок, ул. Ачипсинская, 12</Address>
+    <Title>Инструктор по сноуборду Газпром Лаура Альпика</Title>
+    <Description>Пологие широкие выкаты Лауры на Газпром Поляне — идеальное место, чтобы впервые встать на сноуборд, а рельеф Альпики позволяет уверенно раскатывать дуги.
+
+Мы — официальная служба «Белый Склон» (команда аккредитованных инструкторов НЛИ, официальное ИП с чеком). Не нужно искать свободное окно у одного частника — подбираем тренера под ваш день, уровень и задачи.
+
+Почему гости выбирают сноуборд на Газпроме:
+• Спокойные широкие склоны без толпы — комфортно учиться даже тем, кто никогда не стоял на доске.
+• Проход без очередей на подъёмники с тренером НЛИ.
+• От индивидуальных часов до Про-инструкторов и закрытых мини-групп для компании.
+• Помогаем подобрать правильную ростовку доски и жёсткость ботинок.
+
+Актуальные тарифы — Газпром Поляна (Лаура / Альпика) (Базовый сезон):
+• Индивидуально (1 чел.): 1 час — 6 200 ₽, 2 часа — 10 500 ₽ (3 занятия — 30 000 ₽).
+• Парное занятие (2 чел., 2 часа): 13 000 ₽.
+• Про-инструктор (2ч): 13 000 ₽ (1 чел.) / 15 000 ₽ (2 чел.); ТОП-инструктор кат. А — от 18 000 ₽.
+• Групповое (от 3 чел.): от 2 400 ₽/час с чел.; Детская школа (3ч со снаряжением) — 8 000 ₽.
+
+Партнёрские привилегии для наших гостей в Красной Поляне:
+• Скидка на партнёрские отели 5★ в Красной Поляне и Эсто-Садке: 5% при заказе инструктора, 5% при заказе проката снаряжения, и максимальные 10% при заказе инструктора и проката вместе (экономия на отеле фактически окупает обучение!).
+• Скидка 10% в нашем партнёрском прокате снаряжения в Красной Поляне.
+• Скидка около 12% на ски-пассы Курорта Красная Поляна и Газпром Поляны — строго при подборе снаряжения в нашем партнёрском прокате.
+• Организуем семейный отдых и корпоративные выезды «под ключ» по договору от ИП с чеком.
+
+Оставьте в чате дату приезда и уровень на сноуборде — подтвердим слот на Лауре или Альпике и посчитаем ски-пасс со скидкой ~12%.</Description>
+    <Price>2400</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Групповое занятие</ServiceName>
+        <ServicePrice>2400</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>6200</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
+        <ServicePrice>10500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
+        <ServicePrice>13000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>ТОП-инструктор кат. А (2 часа)</ServiceTitle>
+        <ServicePrice>18000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Детская школа (3ч со снаряжением)</ServiceTitle>
+        <ServicePrice>8000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-GP-02-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-GP-02-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-GP-02-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-GP-02-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>KP-KID-01-V1</Id>
+    <DateBegin>2026-12-14T10:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Лыжный спорт</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для детей</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Новички</Option>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Краснодарский край, Сочи, с. Эстосадок, ул. Эстонская, 51</Address>
+    <Title>Детский инструктор лыжи сноуборд Красная Поляна 6+</Title>
+    <Description>Ищете внимательного и доброго детского инструктора в Красной Поляне, на Газпроме или Розе Хутор? Обучаем детей с 6 лет и подростков горным лыжам и сноуборду в игровой, безопасной форме.
+
+Мы — официальная служба «Белый Склон» (команда аккредитованных инструкторов НЛИ, официальное ИП с чеком). Не нужно искать свободное окно у одного частника — подбираем тренера под ваш день, уровень и задачи.
+
+Как проходят детские тренировки:
+• Тренер полностью следит за безопасностью и настроением ребёнка, подбирает пологий учебный склон.
+• Проходим подъёмники без очередей — ребёнок не устаёт и не мёрзнет в ожидании посадки.
+• В команде есть инструкторы-девушки и мужчины с опытом работы именно с детьми от 6 лет.
+• Можно взять параллельно инструктора для родителей, чтобы вся семья каталась в удовольствие.
+
+Актуальные тарифы — Курорт Красная Поляна (Базовый сезон):
+• Индивидуально (1 чел.): 1 час — 5 000 ₽, 2 часа — 9 500 ₽ (пакет 3 дня по 2ч — 24 300 ₽).
+• Парное занятие (2 чел.): 1 час — 7 000 ₽, 2 часа — 12 500 ₽.
+• Вечернее катание (2 часа): 1 чел. — 8 000 ₽, 2 чел. — 10 500 ₽.
+• Групповые: «Команда» от 3 чел. — от 2 700 ₽/час с чел.; «Учись катать» (2ч) — 5 250 ₽.
+
+Партнёрские привилегии для наших гостей в Красной Поляне:
+• Скидка на партнёрские отели 5★ в Красной Поляне и Эсто-Садке: 5% при заказе инструктора, 5% при заказе проката снаряжения, и максимальные 10% при заказе инструктора и проката вместе (экономия на отеле фактически окупает обучение!).
+• Скидка 10% в нашем партнёрском прокате снаряжения в Красной Поляне.
+• Скидка около 12% на ски-пассы Курорта Красная Поляна и Газпром Поляны — строго при подборе снаряжения в нашем партнёрском прокате.
+• Организуем семейный отдых и корпоративные выезды «под ключ» по договору от ИП с чеком.
+
+Напишите в чат возраст ребёнка (от 6 лет), лыжи или сноуборд и курорт — подберём лучшего детского тренера!</Description>
+    <Price>2700</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Групповое занятие</ServiceName>
+        <ServicePrice>2700</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
+        <ServicePrice>9500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
+        <ServicePrice>12500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Вечернее катание (2 часа)</ServiceTitle>
+        <ServicePrice>8000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KID-01-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KID-01-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KID-01-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-KID-01-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>KP-VIP-01-V1</Id>
+    <DateBegin>2026-12-14T19:30:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Лыжный спорт</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Краснодарский край, Сочи, с. Эстосадок, наб. Панорама, 4</Address>
+    <Title>ВИП инструктор карвинг личный гид Роза Хутор</Title>
+    <Description>Выходите на новый уровень катания с ВИП-инструкторами и личными гидами на Розе Хутор: чистые резаные дуги карвинга, уверенный фристайл, разбитый склон и персональное сопровождение на весь день.
+
+Мы — официальная служба «Белый Склон» (команда аккредитованных инструкторов НЛИ, официальное ИП с чеком). Не нужно искать свободное окно у одного частника — подбираем тренера под ваш день, уровень и задачи.
+
+Что входит в ВИП-формат и работу Личного гида:
+— Инструкторы высокой квалификации НЛИ: точная биомеханика, видеоразбор техники и снятие «потолка» прогресса.
+— Максимальный комфорт: проход без очередей на все подъёмники, планирование лучших трасс под состояние снега.
+— Личный гид на весь день берёт на себя логистику катания, выбор лучших склонов и видовых ресторанов.
+— Полная конфиденциальность и официальная оплата от ИП с чеком.
+
+Актуальные тарифы — Роза Хутор (ВИП) (Базовый сезон):
+• ВИП-инструктор (1 чел.): 2 часа — 13 400 ₽, 3 часа — 19 900 ₽; профи-техника/карвинг (2ч) — 15 900 ₽.
+• Для двоих (2ч): 17 200 ₽; для троих (2ч) — 19 800 ₽.
+• Личный гид на весь день: 42 500 ₽ (доп. гость +11 000 ₽).
+• Групповое (от 4 чел., 2ч): 5 500 ₽ с человека.
+
+Партнёрские привилегии для наших гостей в Красной Поляне:
+• Скидка на партнёрские отели 5★ в Красной Поляне и Эсто-Садке: 5% при заказе инструктора, 5% при заказе проката снаряжения, и максимальные 10% при заказе инструктора и проката вместе (экономия на отеле фактически окупает обучение!).
+• Скидка 10% в нашем партнёрском прокате снаряжения в Красной Поляне.
+• При катании в другие дни на Курорте Красная Поляна или Газпром Поляне — доступна скидка около 12% на ски-пассы этих курортов (при аренде снаряжения в нашем прокате).
+• Организуем семейный отдых и корпоративные выезды «под ключ» по договору от ИП с чеком.
+
+Напишите в чат даты и цели (карвинг / прогресс / личный гид на день) — закрепим сильного ТОП-инструктора на Розе Хутор.</Description>
+    <Price>5500</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>ВИП-занятие 1 чел. (2 часа)</ServiceTitle>
+        <ServicePrice>13400</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>ВИП-техника / карвинг (2 часа)</ServiceTitle>
+        <ServicePrice>15900</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>ВИП-занятие 2 чел. (2 часа)</ServiceTitle>
+        <ServicePrice>17200</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Личный гид на весь день</ServiceTitle>
+        <ServicePrice>42500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Групповое занятие</ServiceName>
+        <ServicePrice>5500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-VIP-01-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-VIP-01-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-VIP-01-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-VIP-01-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>SH-GS-01-V3</Id>
+    <DateBegin>2026-12-11T05:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Лыжный спорт</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+      <Option>Для детей</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Новички</Option>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Кемеровская область, пгт. Шерегеш, ул. Гора Зелёная, 1</Address>
+    <Title>Инструктор по горным лыжам Шерегеш НЛИ</Title>
+    <Description>Научим уверенно и красиво кататься на горных лыжах в Шерегеше — от первых шагов на учебном выкате до красивых параллельных дуг на всех секторах Горы Зелёной.
+
+Служба «Белый Склон» — команда аккредитованных инструкторов НЛИ во всех секторах Горы Зелёной (Секторы A, E, F). Работаем официально от ИП с выдачей чека.
+
+Почему гости выбирают нашу команду в Шерегеше:
+• Всегда есть свободный аттестованный тренер НЛИ под ваш удобный сектор (Секторы A, E, F).
+• Чёткая пошаговая методика: правильная стойка, безопасное торможение и контроль скорости на любом рельефе.
+• В сибирский мороз гибко строим график с короткими паузами в тепле.
+• Работаем со взрослыми любого уровня и детьми от 6 лет.
+
+Актуальные тарифы в Шерегеше (Базовый сезон):
+• Индивидуально / Детский инструктор (от 6 лет, от 1 часа; в мороз с перерывами в тепле): от 5 000 ₽/час.
+• Занятие вдвоём или компанией (2 часа, один уровень): вдвоём — 12 000 ₽, втроём — 16 000 ₽, вчетвером — 19 000 ₽.
+• Фрирайд с гидом (глубокий снег, чтение рельефа, лавинная подготовка, бэккантри): от 5 000 ₽.
+• Фристайл в сноупарке (кикеры и рейлы): от 5 500 ₽.
+• Личный гид (встреча в отеле, помощь с прокатом и сопровождение по секторам): от 20 000 ₽.
+
+Дополнительно организуем выезды со снегоходчиками Шерегеша (ориентир от 6 000 ₽/час — точный расчёт под маршрут, длительность и число гостей дадим в чате):
+• Фрирайд-заброски в нетронутый сибирский пухляк (в связке с гидом НЛИ или самостоятельно).
+• Обзорные прогулки на снегоходах к Поклонному кресту, скалам Верблюды и по таёжным панорамам.
+Напишите в чат даты поездки, сектор и ваш уровень — за 5 минут закрепим за вами инструктора по лыжам в Шерегеше!</Description>
+    <Price>5000</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Занятие вдвоём (2 часа)</ServiceTitle>
+        <ServicePrice>12000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Компания 3–4 чел. (2 часа)</ServiceTitle>
+        <ServicePrice>16000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фрирайд с гидом (пухляк/бэккантри)</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фристайл в сноупарке</ServiceTitle>
+        <ServicePrice>5500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Личный гид (встреча в отеле)</ServiceTitle>
+        <ServicePrice>20000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Снегоходы (заброски и экскурсии)</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-01-V3_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-01-V3_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-01-V3_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-01-V3_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>SH-GS-02-V2</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Сноуборд</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+      <Option>Для детей</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Новички</Option>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Кемеровская область, пгт. Шерегеш, ул. Снежная, 53В</Address>
+    <Title>Инструктор по сноуборду Шерегеш НЛИ</Title>
+    <Description>Мягкий сибирский снег Шерегеша — лучшее место, чтобы встать на сноуборд без страха и лишних падений! Проводим уроки в Секторе Е, Секторе А и Секторе F.
+
+Служба «Белый Склон» — команда аккредитованных инструкторов НЛИ во всех секторах Горы Зелёной (Секторы A, E, F). Работаем официально от ИП с выдачей чека.
+
+Как проходит обучение на сноуборде:
+1. Подбираем правильную стойку и проверяем углы креплений на вашей доске.
+2. Отрабатываем соскальзывание на заднем и переднем канте, затем уверенную перекантовку и плавные дуги.
+3. Для продолжающих — карвинг, исправление «закатанных» ошибок, выход в мягкий снег и сноупарк.
+4. Обучаем взрослых и детей от 6 лет.
+
+Актуальные тарифы в Шерегеше (Базовый сезон):
+• Индивидуально / Детский инструктор (от 6 лет, от 1 часа; в мороз с перерывами в тепле): от 5 000 ₽/час.
+• Занятие вдвоём или компанией (2 часа, один уровень): вдвоём — 12 000 ₽, втроём — 16 000 ₽, вчетвером — 19 000 ₽.
+• Фрирайд с гидом (глубокий снег, чтение рельефа, лавинная подготовка, бэккантри): от 5 000 ₽.
+• Фристайл в сноупарке (кикеры и рейлы): от 5 500 ₽.
+• Личный гид (встреча в отеле, помощь с прокатом и сопровождение по секторам): от 20 000 ₽.
+
+Дополнительно организуем выезды со снегоходчиками Шерегеша (ориентир от 6 000 ₽/час — точный расчёт под маршрут, длительность и число гостей дадим в чате):
+• Фрирайд-заброски в нетронутый сибирский пухляк (в связке с гидом НЛИ или самостоятельно).
+• Обзорные прогулки на снегоходах к Поклонному кресту, скалам Верблюды и по таёжным панорамам.
+Пишите в сообщения даты приезда, сектор и опыт на сноуборде — оперативно подберём свободного инструктора!</Description>
+    <Price>5000</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Занятие вдвоём (2 часа)</ServiceTitle>
+        <ServicePrice>12000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Компания 3–4 чел. (2 часа)</ServiceTitle>
+        <ServicePrice>16000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фрирайд с гидом (пухляк/бэккантри)</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фристайл в сноупарке</ServiceTitle>
+        <ServicePrice>5500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Личный гид (встреча в отеле)</ServiceTitle>
+        <ServicePrice>20000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Снегоходы (заброски и экскурсии)</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-02-V2_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-02-V2_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-02-V2_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-02-V2_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>SH-GS-03-V2</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Лыжный спорт</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для детей</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Новички</Option>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Кемеровская область, пгт. Шерегеш, ул. Снежная, 36</Address>
+    <Title>Детский инструктор лыжи сноуборд Шерегеш 6+</Title>
+    <Description>Ищете заботливого и терпеливого детского инструктора в Шерегеше? Ставим детей с 6 лет и подростков на горные лыжи и сноуборд бережно и без слёз.
+
+Служба «Белый Склон» — команда аккредитованных инструкторов НЛИ во всех секторах Горы Зелёной (Секторы A, E, F). Работаем официально от ИП с выдачей чека.
+
+Особенности детских занятий в Шерегеше:
+• Ребёнок занимается с тренером один на один (от 1 часа) — 100% внимания и безопасности.
+• В сибирский мороз грамотно разбиваем урок на короткие выходы на склон с перерывами в тепле.
+• Пологие безопасные выкаты Сектора А и Сектора Е; в команде есть инструкторы-девушки и мужчины.
+• Можно параллельно взять тренера для родителей или Личного гида для всей семьи.
+
+Актуальные тарифы в Шерегеше (Базовый сезон):
+• Индивидуально / Детский инструктор (от 6 лет, от 1 часа; в мороз с перерывами в тепле): от 5 000 ₽/час.
+• Занятие вдвоём или компанией (2 часа, один уровень): вдвоём — 12 000 ₽, втроём — 16 000 ₽, вчетвером — 19 000 ₽.
+• Фрирайд с гидом (глубокий снег, чтение рельефа, лавинная подготовка, бэккантри): от 5 000 ₽.
+• Фристайл в сноупарке (кикеры и рейлы): от 5 500 ₽.
+• Личный гид (встреча в отеле, помощь с прокатом и сопровождение по секторам): от 20 000 ₽.
+
+Дополнительно организуем выезды со снегоходчиками Шерегеша (ориентир от 6 000 ₽/час — точный расчёт под маршрут, длительность и число гостей дадим в чате):
+• Фрирайд-заброски в нетронутый сибирский пухляк (в связке с гидом НЛИ или самостоятельно).
+• Обзорные прогулки на снегоходах к Поклонному кресту, скалам Верблюды и по таёжным панорамам.
+Напишите возраст ребёнка (от 6 лет), снаряд (лыжи/сноуборд) и даты отдыха в Шерегеше!</Description>
+    <Price>5000</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Занятие вдвоём (2 часа)</ServiceTitle>
+        <ServicePrice>12000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Компания 3–4 чел. (2 часа)</ServiceTitle>
+        <ServicePrice>16000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фрирайд с гидом (пухляк/бэккантри)</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фристайл в сноупарке</ServiceTitle>
+        <ServicePrice>5500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Личный гид (встреча в отеле)</ServiceTitle>
+        <ServicePrice>20000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Снегоходы (заброски и экскурсии)</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-03-V2_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-03-V2_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-03-V2_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-03-V2_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>SH-GS-04-V2</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Лыжный спорт</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Кемеровская область, пгт. Шерегеш, ул. Горнолыжная, 18А</Address>
+    <Title>Фрирайд гид и обучение Шерегеш лыжи сноуборд</Title>
+    <Description>Хотите раскатать легендарный сибирский пухляк Шерегеша безопасно и красиво? Проводим обучение фрирайду и внетрассовые выходы с опытными гидами НЛИ (лыжи и сноуборд).
+
+Служба «Белый Склон» — команда аккредитованных инструкторов НЛИ во всех секторах Горы Зелёной (Секторы A, E, F). Работаем официально от ИП с выдачей чека.
+
+Что входит в фрирайд-программу (для уверенно катающихся по красным трассам):
+— Постановка техники катания в глубоком снегу и между кедрами без закапывания.
+— Чтение горного рельефа, выбор безопасных линий спуска, лавинный брифинг и бэккантри.
+— Знаем нераскатанные лесные просеки и скрытые поля Секторов A, E и F.
+— Организуем комбинированные дни: фрирайд-гид НЛИ + заброски на мощных снегоходах в целину!
+
+Актуальные тарифы в Шерегеше (Базовый сезон):
+• Индивидуально / Детский инструктор (от 6 лет, от 1 часа; в мороз с перерывами в тепле): от 5 000 ₽/час.
+• Занятие вдвоём или компанией (2 часа, один уровень): вдвоём — 12 000 ₽, втроём — 16 000 ₽, вчетвером — 19 000 ₽.
+• Фрирайд с гидом (глубокий снег, чтение рельефа, лавинная подготовка, бэккантри): от 5 000 ₽.
+• Фристайл в сноупарке (кикеры и рейлы): от 5 500 ₽.
+• Личный гид (встреча в отеле, помощь с прокатом и сопровождение по секторам): от 20 000 ₽.
+
+Дополнительно организуем выезды со снегоходчиками Шерегеша (ориентир от 6 000 ₽/час — точный расчёт под маршрут, длительность и число гостей дадим в чате):
+• Фрирайд-заброски в нетронутый сибирский пухляк (в связке с гидом НЛИ или самостоятельно).
+• Обзорные прогулки на снегоходах к Поклонному кресту, скалам Верблюды и по таёжным панорамам.
+Напишите в чат даты, ваш уровень катания и сколько райдеров в группе — соберём мощный фрирайд-день в Шерегеше!</Description>
+    <Price>5000</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Занятие вдвоём (2 часа)</ServiceTitle>
+        <ServicePrice>12000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Компания 3–4 чел. (2 часа)</ServiceTitle>
+        <ServicePrice>16000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фрирайд с гидом (пухляк/бэккантри)</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фристайл в сноупарке</ServiceTitle>
+        <ServicePrice>5500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Личный гид (встреча в отеле)</ServiceTitle>
+        <ServicePrice>20000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Снегоходы (заброски и экскурсии)</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-04-V2_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-04-V2_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-04-V2_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GS-04-V2_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>SH-GRP-01-V1</Id>
+    <DateBegin>2026-12-13T06:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Сноуборд</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+      <Option>Для детей</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Новички</Option>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Кемеровская область, пгт. Шерегеш, ул. Весенняя, 41</Address>
+    <Title>Инструктор лыжи сноуборд вдвоём компанией Шерегеш</Title>
+    <Description>Приехали в Шерегеш парой, с друзьями или семьёй? Обучение в закрытой мини-группе (2–4 человека одного уровня) — самый весёлый и выгодный способ встать на лыжи или сноуборд!
+
+Служба «Белый Склон» — команда аккредитованных инструкторов НЛИ во всех секторах Горы Зелёной (Секторы A, E, F). Работаем официально от ИП с выдачей чека.
+
+Почему парные и командные уроки (2 часа) так популярны:
+• Цена на каждого участника заметно ниже индивидуального урока, при этом всё внимание тренера только вашей компании.
+• Никаких посторонних людей в группе — двигаемся в комфортном именно для вас темпе.
+• Можно взять одного инструктора на 2–4 человека одного уровня и снаряда, либо 2 инструкторов параллельно (лыжи + борд).
+• Работаем во всех секторах Шерегеша, берём подростков и детей от 6 лет.
+
+Актуальные тарифы в Шерегеше (Базовый сезон):
+• Индивидуально / Детский инструктор (от 6 лет, от 1 часа; в мороз с перерывами в тепле): от 5 000 ₽/час.
+• Занятие вдвоём или компанией (2 часа, один уровень): вдвоём — 12 000 ₽, втроём — 16 000 ₽, вчетвером — 19 000 ₽.
+• Фрирайд с гидом (глубокий снег, чтение рельефа, лавинная подготовка, бэккантри): от 5 000 ₽.
+• Фристайл в сноупарке (кикеры и рейлы): от 5 500 ₽.
+• Личный гид (встреча в отеле, помощь с прокатом и сопровождение по секторам): от 20 000 ₽.
+
+Дополнительно организуем выезды со снегоходчиками Шерегеша (ориентир от 6 000 ₽/час — точный расчёт под маршрут, длительность и число гостей дадим в чате):
+• Фрирайд-заброски в нетронутый сибирский пухляк (в связке с гидом НЛИ или самостоятельно).
+• Обзорные прогулки на снегоходах к Поклонному кресту, скалам Верблюды и по таёжным панорамам.
+Напишите, сколько вас человек, снаряд и даты — рассчитаем точную стоимость и закрепим удобное окно!</Description>
+    <Price>5000</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Занятие вдвоём (2 часа)</ServiceTitle>
+        <ServicePrice>12000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Компания 3–4 чел. (2 часа)</ServiceTitle>
+        <ServicePrice>16000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фрирайд с гидом (пухляк/бэккантри)</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фристайл в сноупарке</ServiceTitle>
+        <ServicePrice>5500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Личный гид (встреча в отеле)</ServiceTitle>
+        <ServicePrice>20000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Снегоходы (заброски и экскурсии)</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GRP-01-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GRP-01-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GRP-01-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-GRP-01-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>SH-FST-01-V1</Id>
+    <DateBegin>2026-12-13T15:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Творчество, хобби, спорт</ServiceSubtype>
+    <Speciality>Спорт, танцы</Speciality>
+    <SubjectOrSpecialty>Сноуборд</SubjectOrSpecialty>
+    <WorkExperience>7–9 лет</WorkExperience>
+    <ForWhom>
+      <Option>Для взрослых</Option>
+    </ForWhom>
+    <Place>
+      <Option>У себя</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Classes>
+      <Option>Индивидуальные</Option>
+      <Option>Групповые</Option>
+    </Classes>
+    <Level>
+      <Option>Опытные</Option>
+    </Level>
+    <WorkDays>
+      <Option>Понедельник</Option>
+      <Option>Вторник</Option>
+      <Option>Среда</Option>
+      <Option>Четверг</Option>
+      <Option>Пятница</Option>
+      <Option>Суббота</Option>
+      <Option>Воскресенье</Option>
+    </WorkDays>
+    <WorkTimeFrom>08:00</WorkTimeFrom>
+    <WorkTimeTo>21:00</WorkTimeTo>
+    <Address>Кемеровская область, пгт. Шерегеш, ул. Олимпийская, 4</Address>
+    <Title>Фристайл сноупарк и личный гид в Шерегеше НЛИ</Title>
+    <Description>Мечтаете уверенно прыгать с трамплинов, скользить по перилам в сноупарке или провести идеальный день катания с Личным гидом в Шерегеше? Наши профи-инструкторы НЛИ помогут прогрессировать безопасно.
+
+Служба «Белый Склон» — команда аккредитованных инструкторов НЛИ во всех секторах Горы Зелёной (Секторы A, E, F). Работаем официально от ИП с выдачей чека.
+
+Два продвинутых формата на выбор:
+• Фристайл в сноупарке (лыжи / сноуборд): подводящие упражнения, олли, стабильные вылеты с кикеров, базовые гребы, вращения и работа на боксах/рейлах.
+• Личный гид на день: встреча прямо в вашем отеле, помощь с подбором инвентаря и ски-пасса, сопровождение по лучшим трассам и локациям всех секторов.
+• По запросу дополняем день снегоходными забросками в свежий снег.
+
+Актуальные тарифы в Шерегеше (Базовый сезон):
+• Индивидуально / Детский инструктор (от 6 лет, от 1 часа; в мороз с перерывами в тепле): от 5 000 ₽/час.
+• Занятие вдвоём или компанией (2 часа, один уровень): вдвоём — 12 000 ₽, втроём — 16 000 ₽, вчетвером — 19 000 ₽.
+• Фрирайд с гидом (глубокий снег, чтение рельефа, лавинная подготовка, бэккантри): от 5 000 ₽.
+• Фристайл в сноупарке (кикеры и рейлы): от 5 500 ₽.
+• Личный гид (встреча в отеле, помощь с прокатом и сопровождение по секторам): от 20 000 ₽.
+
+Дополнительно организуем выезды со снегоходчиками Шерегеша (ориентир от 6 000 ₽/час — точный расчёт под маршрут, длительность и число гостей дадим в чате):
+• Фрирайд-заброски в нетронутый сибирский пухляк (в связке с гидом НЛИ или самостоятельно).
+• Обзорные прогулки на снегоходах к Поклонному кресту, скалам Верблюды и по таёжным панорамам.
+Расскажите в чате о вашем опыте и целях — подберём сильного фристайл-тренера или Личного гида под ваши даты.</Description>
+    <Price>5000</Price>
+    <StartingPrice>Да</StartingPrice>
+    <PriceList>
+      <Service>
+        <ServiceName>Индивидуальные занятия</ServiceName>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Занятие вдвоём (2 часа)</ServiceTitle>
+        <ServicePrice>12000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Компания 3–4 чел. (2 часа)</ServiceTitle>
+        <ServicePrice>16000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фрирайд с гидом (пухляк/бэккантри)</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фристайл в сноупарке</ServiceTitle>
+        <ServicePrice>5500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Личный гид (встреча в отеле)</ServiceTitle>
+        <ServicePrice>20000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Снегоходы (заброски и экскурсии)</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-FST-01-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-FST-01-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-FST-01-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-FST-01-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>KP-PKG-01-V1</Id>
+    <DateBegin>2026-12-12T11:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Услуги посредников</ServiceType>
+    <ServiceSubtype>Туристические услуги</ServiceSubtype>
+    <Place>
+      <Option>Удалённо</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Prepayment>Нет</Prepayment>
+    <Address>Краснодарский край, Сочи, пгт. Красная Поляна, ул. Защитников Кавказа, 77</Address>
+    <Title>Горнолыжный отдых под ключ Красная Поляна 5★</Title>
+    <Description>Соберём ваш зимний отдых в Красной Поляне и Эсто-Садке «под ключ» в одном окне — с реальной партнёрской экономией на отеле 5★, прокате и ски-пассах.
+
+Служба «Белый Склон» работает официально от ИП: заключаем договор, принимаем безналичный расчёт (для организаций B2B и частных гостей), выдаём чек и прозрачную смету до оплаты.
+
+Что берём на себя:
+• Подбор и бронирование номеров в проверенных партнёрских отелях 5★ в Красной Поляне и Эсто-Садке.
+• Быстрая выдача современного снаряжения в партнёрском прокате без переплат на курорте.
+• Оформление ски-пассов Курорта Красная Поляна и Газпром Поляны с партнёрской выгодой.
+• График занятий с аккредитованными инструкторами НЛИ на все три курорта (КП, Газпром, Роза Хутор).
+
+Какие партнёрские привилегии вы получаете в одном окне:
+• Партнёрские отели 5★ в Красной Поляне и Эсто-Садке со скидкой до 10%: 5% при заказе услуг инструктора НЛИ, 5% при заказе проката снаряжения, и полные 10% при заказе инструктора и проката вместе!
+• Партнёрский прокат горнолыжного и сноубордического снаряжения в Красной Поляне — скидка 10% для всех участников поездки.
+• Ски-пассы Курорта Красная Поляна и Газпром Поляны со скидкой около 12% (действует строго при подборе снаряжения в нашем партнёрском прокате).
+• Команда аккредитованных инструкторов НЛИ (лыжи и сноуборд, взрослые и дети от 6 лет) — приоритетный проход на канатные дороги без очередей на всех трёх курортах.
+
+Экономия 10% на отеле 5★ вместе со скидками на прокат и ски-пассы КП/Газпрома часто полностью окупает стоимость занятий с инструктором!
+
+Напишите в чат даты поездки, количество гостей и нужен ли инструктор/прокат — за 10 минут сделаем прозрачный расчёт «Без нас vs Через нас»!</Description>
+    <Price>5000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Организация отдыха в Красной Поляне под ключ</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Обучение с инструктором НЛИ (без очереди)</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-PKG-01-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-PKG-01-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-PKG-01-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-PKG-01-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>KP-PKG-02-V1</Id>
+    <DateBegin>2026-12-14T11:30:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Услуги посредников</ServiceType>
+    <ServiceSubtype>Туристические услуги</ServiceSubtype>
+    <Place>
+      <Option>Удалённо</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Prepayment>Нет</Prepayment>
+    <Address>Краснодарский край, Сочи, с. Эстосадок, ул. Олимпийская, 35</Address>
+    <Title>Семейный отдых в Красной Поляне и Эсто-Садке 6+</Title>
+    <Description>Продумаем спокойный и комфортный семейный отпуск в горах Сочи для родителей с детьми от 6 лет — без суеты с поиском жилья, ботинок и детских тренеров на месте.
+
+Служба «Белый Склон» работает официально от ИП: заключаем договор, принимаем безналичный расчёт (для организаций B2B и частных гостей), выдаём чек и прозрачную смету до оплаты.
+
+Почему семьи выбирают организацию через «Белый Склон»:
+— Просторные номера в партнёрских отелях 5★ рядом со склонами и инфраструктурой.
+— Подгонка детских и взрослых комплектов лыж/сноубордов, шлемов и защиты в партнёрском прокате.
+— Добрые детские инструкторы НЛИ (от 6 лет) с проходом на канатки без очередей, чтобы дети не мёрзли.
+— Единый координатор на связи от бронирования до последнего спуска.
+
+Какие партнёрские привилегии вы получаете в одном окне:
+• Партнёрские отели 5★ в Красной Поляне и Эсто-Садке со скидкой до 10%: 5% при заказе услуг инструктора НЛИ, 5% при заказе проката снаряжения, и полные 10% при заказе инструктора и проката вместе!
+• Партнёрский прокат горнолыжного и сноубордического снаряжения в Красной Поляне — скидка 10% для всех участников поездки.
+• Ски-пассы Курорта Красная Поляна и Газпром Поляны со скидкой около 12% (действует строго при подборе снаряжения в нашем партнёрском прокате).
+• Команда аккредитованных инструкторов НЛИ (лыжи и сноуборд, взрослые и дети от 6 лет) — приоритетный проход на канатные дороги без очередей на всех трёх курортах.
+
+Экономия 10% на отеле 5★ вместе со скидками на прокат и ски-пассы КП/Газпрома часто полностью окупает стоимость занятий с инструктором!
+
+Пришлите в сообщения даты, возраст детей и пожелания по катанию — подготовим готовый семейный план и смету экономии!</Description>
+    <Price>5000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Организация отдыха в Красной Поляне под ключ</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Обучение с инструктором НЛИ (без очереди)</ServiceTitle>
+        <ServicePrice>6200</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-PKG-02-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-PKG-02-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-PKG-02-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-PKG-02-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>KP-B2B-01-V1</Id>
+    <DateBegin>2026-12-13T11:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Праздники, мероприятия</ServiceType>
+    <ServiceSubtype>Организаторы</ServiceSubtype>
+    <Address>Краснодарский край, Сочи, пгт. Красная Поляна, ул. Горная Карусель, 5</Address>
+    <Title>Корпоративный отдых и тимбилдинг Красная Поляна</Title>
+    <Description>Организуем зимний корпоратив, выездную сессию или горнолыжный тимбилдинг в Красной Поляне для команд от 5 до 50+ человек — с единым подрядчиком и полным пакетом документов.
+
+Служба «Белый Склон» работает официально от ИП: заключаем договор, принимаем безналичный расчёт (для организаций B2B и частных гостей), выдаём чек и прозрачную смету до оплаты.
+
+Удобный формат для HR-отделов и руководителей:
+• Официальный договор от ИП, безналичный расчёт от юридического лица, закрывающие документы и чеки.
+• Блок номеров в партнёрских отелях 5★ со скидкой до 10% (5% при инструкторах, 5% при прокате, 10% вместе).
+• Централизованная экипировка всей группы по спискам в партнёрском прокате (−10%) и ски-пассы КП/Газпром (~−12%).
+• Штат аттестованных инструкторов НЛИ для разделения сотрудников на подгруппы (новички и опытные, лыжи и сноуборд) без очередей.
+
+Какие партнёрские привилегии вы получаете в одном окне:
+• Партнёрские отели 5★ в Красной Поляне и Эсто-Садке со скидкой до 10%: 5% при заказе услуг инструктора НЛИ, 5% при заказе проката снаряжения, и полные 10% при заказе инструктора и проката вместе!
+• Партнёрский прокат горнолыжного и сноубордического снаряжения в Красной Поляне — скидка 10% для всех участников поездки.
+• Ски-пассы Курорта Красная Поляна и Газпром Поляны со скидкой около 12% (действует строго при подборе снаряжения в нашем партнёрском прокате).
+• Команда аккредитованных инструкторов НЛИ (лыжи и сноуборд, взрослые и дети от 6 лет) — приоритетный проход на канатные дороги без очередей на всех трёх курортах.
+
+Экономия 10% на отеле 5★ вместе со скидками на прокат и ски-пассы КП/Газпрома часто полностью окупает стоимость занятий с инструктором!
+
+Отправьте в чат даты и ориентировочное число сотрудников — подготовим коммерческое предложение и смету в день обращения!</Description>
+    <Price>5000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Организация корпоративного выезда B2B (ИП)</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Команда инструкторов НЛИ для группы</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-B2B-01-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-B2B-01-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-B2B-01-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-B2B-01-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>KP-B2B-02-V1</Id>
+    <DateBegin>2026-12-15T11:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Праздники, мероприятия</ServiceType>
+    <ServiceSubtype>Организаторы</ServiceSubtype>
+    <Address>Краснодарский край, Сочи, с. Эстосадок, ул. Берёзовая, 128</Address>
+    <Title>Организация корпоративных выездов в горах Сочи</Title>
+    <Description>Берём на себя полную логистику зимних деловых выездов, партнёрских встреч и корпоративных туров в Эсто-Садке и Красной Поляне — от заселения до склонов.
+
+Служба «Белый Склон» работает официально от ИП: заключаем договор, принимаем безналичный расчёт (для организаций B2B и частных гостей), выдаём чек и прозрачную смету до оплаты.
+
+Как мы снимаем нагрузку с организатора:
+— Единый куратор проекта координирует отель 5★, прокат, ски-пассы и тайминг команды инструкторов.
+— Комфортно распределяем участников: новички спокойно встают на лыжи/доску, опытные катают с гидами.
+— На семейные корпоративы подключаем детских тренеров НЛИ (дети от 6 лет).
+— Все расчёты прозрачно, официально по счёту от ИП.
+
+Какие партнёрские привилегии вы получаете в одном окне:
+• Партнёрские отели 5★ в Красной Поляне и Эсто-Садке со скидкой до 10%: 5% при заказе услуг инструктора НЛИ, 5% при заказе проката снаряжения, и полные 10% при заказе инструктора и проката вместе!
+• Партнёрский прокат горнолыжного и сноубордического снаряжения в Красной Поляне — скидка 10% для всех участников поездки.
+• Ски-пассы Курорта Красная Поляна и Газпром Поляны со скидкой около 12% (действует строго при подборе снаряжения в нашем партнёрском прокате).
+• Команда аккредитованных инструкторов НЛИ (лыжи и сноуборд, взрослые и дети от 6 лет) — приоритетный проход на канатные дороги без очередей на всех трёх курортах.
+
+Экономия 10% на отеле 5★ вместе со скидками на прокат и ски-пассы КП/Газпрома часто полностью окупает стоимость занятий с инструктором!
+
+Напишите в чат параметры вашего выезда — оперативно соберём программу, тайминг и смету с партнёрскими скидками!</Description>
+    <Price>5000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Организация корпоративного выезда B2B (ИП)</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Команда инструкторов НЛИ для группы</ServiceTitle>
+        <ServicePrice>6200</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-B2B-02-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-B2B-02-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-B2B-02-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/KP-B2B-02-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>SH-SNW-01-V1</Id>
+    <DateBegin>2026-12-11T06:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Досуг и отдых</ServiceType>
+    <ServiceSubtype>Активный отдых</ServiceSubtype>
+    <Address>Кемеровская область, пгт. Шерегеш, ул. Гора Зелёная, 1</Address>
+    <Title>Фрирайд заброски на снегоходах Шерегеш пухляк</Title>
+    <Description>Доставим на мощных горных снегоходах туда, где лежит настоящий нетронутый сибирский пухляк! Организуем фрирайд-заброски и бэккантри-выходы в Шерегеше.
+
+Служба «Белый Склон» организует выезды и отдых в Шерегеше официально от ИП (договор, чек, понятная смета заранее).
+
+Два удобных формата для райдеров (лыжи и сноуборд):
+• Заброска на снегоходах в связке с опытным фрирайд-гидом НЛИ (подбор безопасных линий, чтение рельефа, лавинный брифинг).
+• Только снегоходная заброска до точек старта для самостоятельных опытных компаний.
+• Мощная ухоженная техника и опытные местные проводники, знающие лучшие снежные поля Горной Шории.
+
+Доступные направления и ориентиры стоимости:
+• Услуги снегоходчиков Шерегеша — от 6 000 ₽/час (итоговая цена зависит от маршрута, часов и количества человек):
+  — Фрирайд-заброски в нетронутый сибирский пухляк и зоны бэккантри (в паре с опытным гидом НЛИ или без гида для опытных райдеров).
+  — Живописные экскурсии на снегоходах: Поклонный крест на горе Курган, скалы Верблюды, панорамные тропы сибирской тайги (подходит для пар, друзей и семей с детьми от 6 лет).
+• Команда аккредитованных инструкторов НЛИ (лыжи и сноуборд, Секторы A / E / F, взрослые и дети от 6 лет) — от 5 000 ₽/час; парные/групповые 2ч от 12 000 ₽; фрирайд с гидом от 5 000 ₽.
+• Помощь в планировании поездки в одном окне: помощь с подбором проверенных отелей и шале у склонов Секторов A / E / F, помощь с подбором снаряжения в проверенных прокатах Шерегеша и координация логистики по секторам.
+
+Напишите в чат даты, число райдеров и нужен ли фрирайд-гид — рассчитаем точную стоимость и закрепим технику заранее!</Description>
+    <Price>6000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Катание на снегоходах</ServiceName>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фрирайд-заброска в пухляк с гидом НЛИ</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Экскурсионный выезд по тайге</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-SNW-01-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-SNW-01-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-SNW-01-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-SNW-01-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>SH-SNW-02-V1</Id>
+    <DateBegin>2026-12-12T15:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Досуг и отдых</ServiceType>
+    <ServiceSubtype>Экскурсии</ServiceSubtype>
+    <Address>Кемеровская область, пгт. Шерегеш, ул. Снежная, 53В</Address>
+    <Title>Экскурсии и прогулки на снегоходах в Шерегеше</Title>
+    <Description>Увидьте главные панорамы Горной Шории без пеших подъёмов и сложной подготовки! Приглашаем на живописные экскурсии и прогулки на снегоходах по заснеженной тайге Шерегеша.
+
+Служба «Белый Склон» организует выезды и отдых в Шерегеше официально от ИП (договор, чек, понятная смета заранее).
+
+Популярные обзорные маршруты:
+1. Поклонный крест на горе Курган — захватывающие виды на хребты и топовая точка для зимних фото.
+2. Скалы Верблюды — визитная карточка Шерегеша среди величественных заснеженных кедров.
+3. Таёжные панорамные маршруты — комфортный темп, остановки на фотосессию и горячий чай.
+• Опыт катания на лыжах или сноуборде не нужен; берём пары, компании и семьи с детьми от 6 лет.
+
+Доступные направления и ориентиры стоимости:
+• Услуги снегоходчиков Шерегеша — от 6 000 ₽/час (итоговая цена зависит от маршрута, часов и количества человек):
+  — Фрирайд-заброски в нетронутый сибирский пухляк и зоны бэккантри (в паре с опытным гидом НЛИ или без гида для опытных райдеров).
+  — Живописные экскурсии на снегоходах: Поклонный крест на горе Курган, скалы Верблюды, панорамные тропы сибирской тайги (подходит для пар, друзей и семей с детьми от 6 лет).
+• Команда аккредитованных инструкторов НЛИ (лыжи и сноуборд, Секторы A / E / F, взрослые и дети от 6 лет) — от 5 000 ₽/час; парные/групповые 2ч от 12 000 ₽; фрирайд с гидом от 5 000 ₽.
+• Помощь в планировании поездки в одном окне: помощь с подбором проверенных отелей и шале у склонов Секторов A / E / F, помощь с подбором снаряжения в проверенных прокатах Шерегеша и координация логистики по секторам.
+
+Напишите желаемый день, маршрут и количество гостей — оперативно сориентируем по свободным окнам и цене!</Description>
+    <Price>6000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Экскурсия на снегоходах (Крест / Верблюды)</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Фрирайд-заброска в целину</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-SNW-02-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-SNW-02-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-SNW-02-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-SNW-02-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>SH-PKG-01-V1</Id>
+    <DateBegin>2026-12-14T06:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Услуги посредников</ServiceType>
+    <ServiceSubtype>Туристические услуги</ServiceSubtype>
+    <Place>
+      <Option>Удалённо</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Prepayment>Нет</Prepayment>
+    <Address>Кемеровская область, пгт. Шерегеш, ул. Туристическая, 6/2</Address>
+    <Title>Организация отдыха в Шерегеше: гиды и снегоходы</Title>
+    <Description>Планируете зимний уикенд или отпуск в Шерегеше и хотите собрать всю программу катания без хаотичных поисков на месте? Скоординируем вашу поездку в одном окне!
+
+Служба «Белый Склон» организует выезды и отдых в Шерегеше официально от ИП (договор, чек, понятная смета заранее).
+
+Что организуем под ваши даты:
+• Занятия на горных лыжах и сноуборде с командой НЛИ (новички, семьи с детьми 6+, компании 2–4 чел., фрирайд).
+• Программу на снегоходах: обзорные выезды к скалам Верблюды и Поклонному кресту или фрирайд-заброски.
+• Практичную помощь на месте: подскажем удобные варианты проживания у нужного сектора и проверенный прокат снаряжения.
+
+Доступные направления и ориентиры стоимости:
+• Услуги снегоходчиков Шерегеша — от 6 000 ₽/час (итоговая цена зависит от маршрута, часов и количества человек):
+  — Фрирайд-заброски в нетронутый сибирский пухляк и зоны бэккантри (в паре с опытным гидом НЛИ или без гида для опытных райдеров).
+  — Живописные экскурсии на снегоходах: Поклонный крест на горе Курган, скалы Верблюды, панорамные тропы сибирской тайги (подходит для пар, друзей и семей с детьми от 6 лет).
+• Команда аккредитованных инструкторов НЛИ (лыжи и сноуборд, Секторы A / E / F, взрослые и дети от 6 лет) — от 5 000 ₽/час; парные/групповые 2ч от 12 000 ₽; фрирайд с гидом от 5 000 ₽.
+• Помощь в планировании поездки в одном окне: помощь с подбором проверенных отелей и шале у склонов Секторов A / E / F, помощь с подбором снаряжения в проверенных прокатах Шерегеша и координация логистики по секторам.
+
+Напишите в чат даты приезда, состав компании и пожелания — соберём понятный план отдыха в Шерегеше!</Description>
+    <Price>5000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Координация отдыха и программы в Шерегеше</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Инструктор НЛИ (лыжи / сноуборд 6+)</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Заброски и туры на снегоходах</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-PKG-01-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-PKG-01-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-PKG-01-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-PKG-01-V1_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>SH-PKG-02-V1</Id>
+    <DateBegin>2026-12-15T15:00:00+03:00</DateBegin>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Услуги посредников</ServiceType>
+    <ServiceSubtype>Туристические услуги</ServiceSubtype>
+    <Place>
+      <Option>Удалённо</Option>
+      <Option>У клиента</Option>
+    </Place>
+    <Prepayment>Нет</Prepayment>
+    <Address>Кемеровская область, пгт. Шерегеш, ул. Спортивная, 19</Address>
+    <Title>Зимний тур и программа в Шерегеше для компании</Title>
+    <Description>Едете в Шерегеш большой компанией друзей, семьёй или командой коллег? Поможем выстроить насыщенную и безопасную горнолыжную программу по всем секторам Горы Зелёной.
+
+Служба «Белый Склон» организует выезды и отдых в Шерегеше официально от ИП (договор, чек, понятная смета заранее).
+
+Как проходит координация поездки для группы:
+— Распределяем участников по уровню: новички занимаются с тренерами НЛИ на пологих трассах, опытные выходят на фрирайд.
+— Бронируем снегоходы под всю компанию на один слот (прогулки по тайге или заброски в целину).
+— Помогаем сориентироваться по проживанию, прокату экипировки и логистике между Секторами A, E и F.
+— Возможна официальная оплата от ИП по договору и счёту для корпоративных групп.
+
+Доступные направления и ориентиры стоимости:
+• Услуги снегоходчиков Шерегеша — от 6 000 ₽/час (итоговая цена зависит от маршрута, часов и количества человек):
+  — Фрирайд-заброски в нетронутый сибирский пухляк и зоны бэккантри (в паре с опытным гидом НЛИ или без гида для опытных райдеров).
+  — Живописные экскурсии на снегоходах: Поклонный крест на горе Курган, скалы Верблюды, панорамные тропы сибирской тайги (подходит для пар, друзей и семей с детьми от 6 лет).
+• Команда аккредитованных инструкторов НЛИ (лыжи и сноуборд, Секторы A / E / F, взрослые и дети от 6 лет) — от 5 000 ₽/час; парные/групповые 2ч от 12 000 ₽; фрирайд с гидом от 5 000 ₽.
+• Помощь в планировании поездки в одном окне: помощь с подбором проверенных отелей и шале у склонов Секторов A / E / F, помощь с подбором снаряжения в проверенных прокатах Шерегеша и координация логистики по секторам.
+
+Отправьте в чат даты визита и количество участников — подготовим готовый маршрут и смету программы!</Description>
+    <Price>5000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Координация отдыха и программы в Шерегеше</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Инструктор НЛИ (лыжи / сноуборд 6+)</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Заброски и туры на снегоходах</ServiceTitle>
+        <ServicePrice>6000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-PKG-02-V1_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-PKG-02-V1_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-PKG-02-V1_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-PKG-02-V1_4.jpg"/>
+    </Images>
+  </Ad>
+</Ads>
