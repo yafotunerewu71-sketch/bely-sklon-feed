@@ -62,9 +62,16 @@
 • Скидка на отель 5★ и прокат даёт 10 000–18 000 ₽ экономии за поездку и окупает обучение!
 
 Напишите в чат даты, время и ваш опыт — за 5 минут подтвердим свободного инструктора НЛИ на Розе Хутор и посчитаем выгоду!</Description>
-    <Price>4500</Price>
+    <Price>1500</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор техники / вводное в группе (от)</ServiceTitle>
+        <ServicePrice>1500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Групповое занятие (2 часа, 14:00/19:00)</ServiceTitle>
@@ -176,9 +183,16 @@
 • Пример: 4 ночи в отеле 5★ (−10%) + прокат (−10%) экономят 10 000–18 000 ₽ и заметно окупают уроки.
 
 Пришлите в чат желаемый день и опыт на доске — оперативно закрепим свободного инструктора по сноуборду на Розе Хутор.</Description>
-    <Price>4500</Price>
+    <Price>1500</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор техники / вводное в группе (от)</ServiceTitle>
+        <ServicePrice>1500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Групповое занятие (2 часа, 14:00/19:00)</ServiceTitle>
@@ -290,9 +304,16 @@
 • В сумме экономия часто достигает 10 000–20 000 ₽ за поездку — уроки выходят почти бесплатно.
 
 Напишите даты визита на Лауру или Альпику — подберём свободного тренера и рассчитаем скидку ~12% на ски-пасс Газпрома.</Description>
-    <Price>2400</Price>
+    <Price>1500</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор техники / место в группе (от)</ServiceTitle>
+        <ServicePrice>1500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
         <ServicePrice>2400</ServicePrice>
@@ -403,9 +424,16 @@
 • Реальная экономия 10 000–20 000 ₽ за отпуск фактически окупает занятия с инструктором!
 
 Пишите в сообщения дату и формат урока — быстро закрепим инструктора и посчитаем экономию на отеле 5★, прокате и ски-пассе.</Description>
-    <Price>2700</Price>
+    <Price>1500</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор техники / место в группе (от)</ServiceTitle>
+        <ServicePrice>1500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
         <ServicePrice>2700</ServicePrice>
@@ -509,9 +537,16 @@
 • Пример: 4 ночи в отеле 5★ (−10%) + прокат + ски-пассы КП/Газпром экономят 10 000–20 000 ₽ — это фактически перекрывает обучение!
 
 Напишите в чат даты и сколько вас человек — подберём инструктора по сноуборду и рассчитаем выгодный комбо-комплект.</Description>
-    <Price>2700</Price>
+    <Price>1500</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор техники / место в группе (от)</ServiceTitle>
+        <ServicePrice>1500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
         <ServicePrice>2700</ServicePrice>
@@ -615,9 +650,16 @@
 • В сумме экономия часто достигает 10 000–20 000 ₽ за поездку — уроки выходят почти бесплатно.
 
 Оставьте в чате дату приезда и уровень на сноуборде — подтвердим слот на Лауре или Альпике и посчитаем ски-пасс со скидкой ~12%.</Description>
-    <Price>2400</Price>
+    <Price>1500</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор техники / место в группе (от)</ServiceTitle>
+        <ServicePrice>1500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
         <ServicePrice>2400</ServicePrice>
@@ -726,9 +768,16 @@
 • Реальная экономия 10 000–20 000 ₽ за отпуск фактически окупает занятия с инструктором!
 
 Напишите в чат возраст ребёнка (от 6 лет), лыжи или сноуборд и курорт — подберём лучшего детского тренера!</Description>
-    <Price>2700</Price>
+    <Price>1500</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Детский разбор стойки / группа (от)</ServiceTitle>
+        <ServicePrice>1500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
         <ServicePrice>2700</ServicePrice>
@@ -830,9 +879,16 @@
 • Выгода на отеле 5★ и прокате легко перекрывает стоимость нескольких часов катания с тренером.
 
 Напишите в чат даты и цели (карвинг / прогресс / личный гид на день) — закрепим сильного ТОП-инструктора на Розе Хутор.</Description>
-    <Price>5500</Price>
+    <Price>1500</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Видеоанализ / разбор техники (от)</ServiceTitle>
+        <ServicePrice>1500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>ВИП-занятие 1 чел. (2 часа)</ServiceTitle>
@@ -932,9 +988,16 @@
 • Дополнительно доступны выезды на снегоходах (Крест, Верблюды, пухляк Утуи) — от 6 000 ₽/час за весь снегоход (1–2 чел.).
 
 Напишите в чат даты поездки, сектор и ваш уровень — за 5 минут закрепим за вами инструктора по лыжам в Шерегеше!</Description>
-    <Price>5000</Price>
+    <Price>1900</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор техники / вводное в группе (от)</ServiceTitle>
+        <ServicePrice>1900</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
         <ServicePrice>5000</ServicePrice>
@@ -1039,9 +1102,16 @@
 • Дополнительно доступны выезды на снегоходах (Крест, Верблюды, пухляк Утуи) — от 6 000 ₽/час за весь снегоход (1–2 чел.).
 
 Пишите в сообщения даты приезда, сектор и опыт на сноуборде — оперативно подберём свободного инструктора!</Description>
-    <Price>5000</Price>
+    <Price>1900</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор техники / вводное в группе (от)</ServiceTitle>
+        <ServicePrice>1900</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
         <ServicePrice>5000</ServicePrice>
@@ -1145,9 +1215,16 @@
 • Личный гид для всей семьи (встреча в отеле, подбор снаряжения и склонов): от 20 000 ₽.
 
 Напишите возраст ребёнка (от 6 лет), снаряд (лыжи/сноуборд) и даты отдыха в Шерегеше!</Description>
-    <Price>5000</Price>
+    <Price>1900</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Детский разбор стойки / группа (от)</ServiceTitle>
+        <ServicePrice>1900</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
         <ServicePrice>5000</ServicePrice>
@@ -1237,9 +1314,16 @@
 • Личный гид на день (встреча в отеле и сопровождение по спотам): от 20 000 ₽.
 
 Напишите в чат даты, ваш уровень катания и сколько райдеров в группе — соберём мощный фрирайд-день в Шерегеше!</Description>
-    <Price>5000</Price>
+    <Price>1900</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Подбор трасс / разбор техники (от)</ServiceTitle>
+        <ServicePrice>1900</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Фрирайд с гидом НЛИ (1 час)</ServiceTitle>
@@ -1332,9 +1416,16 @@
 • Индивидуально (1 чел., от 6 лет) — от 5 000 ₽/час.
 
 Напишите, сколько вас человек, снаряд и даты — рассчитаем точную стоимость на каждого и закрепим удобное окно!</Description>
-    <Price>2375</Price>
+    <Price>1900</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Место в мини-группе (от)</ServiceTitle>
+        <ServicePrice>1900</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
         <ServicePrice>2375</ServicePrice>
@@ -1429,9 +1520,16 @@
 • По запросу подключаем снегоходные заброски (от 6 000 ₽/час за весь снегоход, 1–2 чел.).
 
 Расскажите в чате о вашем опыте и целях — подберём сильного фристайл-тренера или Личного гида под ваши даты.</Description>
-    <Price>5500</Price>
+    <Price>1900</Price>
     <StartingPrice>Да</StartingPrice>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор базы трюков / сноупарк (от)</ServiceTitle>
+        <ServicePrice>1900</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за час</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Фристайл в сноупарке (1 час)</ServiceTitle>
@@ -1499,8 +1597,15 @@
 Экономия 10 000–20 000 ₽ на отеле 5★, прокате и ски-пассах КП/Газпрома часто полностью перекрывает стоимость занятий!
 
 Напишите в чат даты поездки, число гостей и нужен ли инструктор/прокат — за 10 минут пришлём бесплатную смету «Без нас vs Через нас»!</Description>
-    <Price>5000</Price>
+    <Price>1500</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Вводное в группе / разбор с чел. (от)</ServiceTitle>
+        <ServicePrice>1500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Инструктор НЛИ (1 час, без очередей)</ServiceTitle>
@@ -1554,8 +1659,15 @@
 • Инструкторы НЛИ (лыжи и сноуборд, от 6 лет) — приоритетный проход на канатки без очередей на КП, Газпроме и Розе Хутор.
 
 Пришлите в сообщения даты, возраст детей (от 6 лет) и пожелания — бесплатно подготовим семейный план и смету экономии!</Description>
-    <Price>5000</Price>
+    <Price>1500</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Вводное в группе / разбор с чел. (от)</ServiceTitle>
+        <ServicePrice>1500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Инструктор НЛИ (1 час, без очередей)</ServiceTitle>
@@ -1616,8 +1728,15 @@
 • Аккредитованные тренеры НЛИ (взрослые и дети 6+) с проходом на подъёмники без очередей — в сумме скидки легко окупают обучение!
 
 Напишите состав вашей пары или компании (2–6 чел.), даты и уровень — составим бесплатный расчёт выгоды и программу за 10 минут!</Description>
-    <Price>5000</Price>
+    <Price>1500</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Вводное в группе / разбор с чел. (от)</ServiceTitle>
+        <ServicePrice>1500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Инструктор НЛИ (1 час, без очередей)</ServiceTitle>
@@ -1666,8 +1785,15 @@
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Напишите в чат даты, число райдеров и нужен ли фрирайд-гид — рассчитаем точную стоимость и закрепим технику заранее!</Description>
-    <Price>6000</Price>
+    <Price>2000</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разовый подъём / место пассажира (от)</ServiceTitle>
+        <ServicePrice>2000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Катание на снегоходах</ServiceName>
         <ServicePrice>6000</ServicePrice>
@@ -1723,8 +1849,15 @@
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Напишите желаемый день, маршрут и количество гостей — оперативно сориентируем по свободным окнам и цене!</Description>
-    <Price>6000</Price>
+    <Price>2000</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Короткий обзорный заезд / с чел. (от)</ServiceTitle>
+        <ServicePrice>2000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Экскурсия на снегоходе (1–2 чел., Крест/Верблюды)</ServiceTitle>
@@ -1781,8 +1914,15 @@
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Пришлите в сообщения дату и сколько вас человек — подберём лучшее светлое окно под ясную погоду!</Description>
-    <Price>6000</Price>
+    <Price>2000</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Короткий обзорный заезд / с чел. (от)</ServiceTitle>
+        <ServicePrice>2000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Экскурсия на снегоходе (1–2 чел., Крест/Верблюды)</ServiceTitle>
@@ -1839,8 +1979,15 @@
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Напишите возраст детей (от 6 лет), дату и желаемую длительность прогулки — сразу рассчитаем семейный выезд!</Description>
-    <Price>6000</Price>
+    <Price>2000</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Короткий выезд / место пассажира (от)</ServiceTitle>
+        <ServicePrice>2000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Катание на снегоходах</ServiceName>
         <ServicePrice>6000</ServicePrice>
@@ -1895,8 +2042,15 @@
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Отправьте в чат время приезда из Таштагола и количество гостей — закрепим технику под ваш график!</Description>
-    <Price>6000</Price>
+    <Price>2000</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Короткий обзорный заезд / с чел. (от)</ServiceTitle>
+        <ServicePrice>2000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Экскурсия на снегоходе (1–2 чел., Крест/Верблюды)</ServiceTitle>
@@ -1952,8 +2106,15 @@
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Напишите даты прилёта или выезда из Новокузнецка и число участников — закрепим снегоходы заранее!</Description>
-    <Price>6000</Price>
+    <Price>2000</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разовый подъём / место пассажира (от)</ServiceTitle>
+        <ServicePrice>2000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Катание на снегоходах</ServiceName>
         <ServicePrice>6000</ServicePrice>
@@ -2008,8 +2169,15 @@
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Пишите в чат даты вашей поездки из Кемерово и состав группы — быстро посчитаем маршрут!</Description>
-    <Price>6000</Price>
+    <Price>2000</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Короткий обзорный заезд / с чел. (от)</ServiceTitle>
+        <ServicePrice>2000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Экскурсия на снегоходе (1–2 чел., Крест/Верблюды)</ServiceTitle>
@@ -2065,8 +2233,15 @@
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Напишите в чат даты визита из Новосибирска и формат катания — закрепим снегоходы и гидов заранее!</Description>
-    <Price>6000</Price>
+    <Price>2000</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разовый подъём / место пассажира (от)</ServiceTitle>
+        <ServicePrice>2000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Катание на снегоходах</ServiceName>
         <ServicePrice>6000</ServicePrice>
