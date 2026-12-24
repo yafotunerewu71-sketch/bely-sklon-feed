@@ -49,11 +49,11 @@
 • Снимаем короткие проезды для видеоразбора ошибок прямо на склоне + яркие кадры на память.
 • Бесплатно подскажем по ботинкам и трассам в чате; обучаем взрослых и детей от 6 лет.
 
-Тарифы — Роза Хутор (Базовый сезон):
-• Групповой блок (2 часа): от 4 500 ₽ (2 250 ₽/ч в 14:00/19:00) и 5 200 ₽ (09:00).
-• Индивидуально (1 чел.): 1ч — 6 200 ₽, 2ч — 10 900 ₽, 3ч — 15 900 ₽.
-• Вдвоём (2ч): 14 200 ₽; мини-группа 3 чел. (2ч) — 16 200 ₽.
-• ВИП-тренер (2ч, карвинг/фристайл): от 14 200 ₽; Личный гид (6ч) — от 35 000 ₽.
+Тарифы — Роза Хутор (Пиковый сезон):
+• Групповой блок (2 часа): от 4 900 ₽ (2 250 ₽/ч в 14:00/19:00) и 5 700 ₽ (09:00).
+• Индивидуально (1 чел.): 1ч — 7 000 ₽, 2ч — 12 200 ₽, 3ч — 17 900 ₽.
+• Вдвоём (2ч): 15 900 ₽; мини-группа 3 чел. (2ч) — 18 200 ₽.
+• ВИП-тренер (2ч, карвинг/фристайл): от 15 800 ₽; Личный гид (6ч) — от 38 900 ₽.
 
 Выгода для гостей «Белый Склон» (расчёт сметы — бесплатно):
 • Партнёрские отели 5★ в красной поляне и эсто-садке: скидка 5% с инструктором, 5% с прокатом и максимальные 10% при заказе вместе.
@@ -75,41 +75,41 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Групповое занятие (2 часа, 14:00/19:00)</ServiceTitle>
-        <ServicePrice>4500</ServicePrice>
+        <ServicePrice>4900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>6200</ServicePrice>
+        <ServicePrice>7000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
-        <ServicePrice>10900</ServicePrice>
+        <ServicePrice>12200</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
-        <ServicePrice>14200</ServicePrice>
+        <ServicePrice>15900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>ВИП-инструктор (2ч карвинг/фристайл)</ServiceTitle>
-        <ServicePrice>14200</ServicePrice>
+        <ServicePrice>15800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Личный гид (6 часов)</ServiceTitle>
-        <ServicePrice>35000</ServicePrice>
+        <ServicePrice>38900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -170,11 +170,11 @@
 3. Пройдём канатные дороги без очередей — в пиковые дни это экономит до 40 минут урока.
 4. Сделаем видеоразбор техники на склоне; подберём тренера-мужчину или девушку (взрослые и дети 6+).
 
-Тарифы — Роза Хутор (Базовый сезон):
-• Групповой блок (2 часа): от 4 500 ₽ (2 250 ₽/ч в 14:00/19:00) и 5 200 ₽ (09:00).
-• Индивидуально (1 чел.): 1ч — 6 200 ₽, 2ч — 10 900 ₽, 3ч — 15 900 ₽.
-• Вдвоём (2ч): 14 200 ₽; мини-группа 3 чел. (2ч) — 16 200 ₽.
-• ВИП-тренер (2ч, карвинг/фристайл): от 14 200 ₽; Личный гид (6ч) — от 35 000 ₽.
+Тарифы — Роза Хутор (Пиковый сезон):
+• Групповой блок (2 часа): от 4 900 ₽ (2 250 ₽/ч в 14:00/19:00) и 5 700 ₽ (09:00).
+• Индивидуально (1 чел.): 1ч — 7 000 ₽, 2ч — 12 200 ₽, 3ч — 17 900 ₽.
+• Вдвоём (2ч): 15 900 ₽; мини-группа 3 чел. (2ч) — 18 200 ₽.
+• ВИП-тренер (2ч, карвинг/фристайл): от 15 800 ₽; Личный гид (6ч) — от 38 900 ₽.
 
 Как занятия окупаются за счёт наших партнёрских скидок:
 • Партнёрские отели 5★ в красной поляне и эсто-садке: −5% с инструктором, −5% с прокатом, −10% при заказе вместе.
@@ -196,41 +196,41 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Групповое занятие (2 часа, 14:00/19:00)</ServiceTitle>
-        <ServicePrice>4500</ServicePrice>
+        <ServicePrice>4900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>6200</ServicePrice>
+        <ServicePrice>7000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
-        <ServicePrice>10900</ServicePrice>
+        <ServicePrice>12200</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
-        <ServicePrice>14200</ServicePrice>
+        <ServicePrice>15900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>ВИП-инструктор (2ч карвинг/фристайл)</ServiceTitle>
-        <ServicePrice>14200</ServicePrice>
+        <ServicePrice>15800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Личный гид (6 часов)</ServiceTitle>
-        <ServicePrice>35000</ServicePrice>
+        <ServicePrice>38900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -291,11 +291,11 @@
 — Доступны Про- и ТОП-инструкторы категории А, выгодные пакеты на 3 и 5 уроков и детская школа (3ч со снаряжением!).
 — Знаем все связки трасс Псехако и Альпики, подбираем лучший склон под погоду.
 
-Тарифы — Газпром Поляна (Лаура / Альпика) (Базовый сезон):
-• Индивидуально (1 чел.): 1ч — 6 200 ₽, 2ч — 10 500 ₽, пакет 3 урока — 30 000 ₽.
-• Вдвоём (2 чел., 2ч): 13 000 ₽.
-• Про-инструктор (2ч): 13 000 ₽ (1 чел.) / 15 000 ₽ (2 чел.); ТОП кат. А — от 18 000 ₽.
-• Группа от 3 чел.: от 2 400 ₽/ч с чел.; Детская школа (3ч со снаряжением) — 8 000 ₽.
+Тарифы — Газпром Поляна (Лаура / Альпика) (Пиковый сезон):
+• Индивидуально (1 чел.): 1ч — 6 800 ₽, 2ч — 11 500 ₽, пакет 3 урока — 33 000 ₽.
+• Вдвоём (2 чел., 2ч): 14 500 ₽.
+• Про-инструктор (2ч): 14 500 ₽ (1 чел.) / 16 500 ₽ (2 чел.); ТОП кат. А — от 19 500 ₽.
+• Группа от 3 чел.: от 2 700 ₽/ч с чел.; Детская школа (3ч со снаряжением) — 8 800 ₽.
 
 Бонусы для наших учеников в Красной Поляне и Эсто-Садке:
 • Скидка на партнёрские отели 5★ в Красной Поляне и Эсто-Садке: 5% при уроке с тренером, 5% при прокате, и полные 10% при бронировании вместе.
@@ -316,41 +316,41 @@
       </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
-        <ServicePrice>2400</ServicePrice>
+        <ServicePrice>2700</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>6200</ServicePrice>
+        <ServicePrice>6800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
-        <ServicePrice>10500</ServicePrice>
+        <ServicePrice>11500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
-        <ServicePrice>13000</ServicePrice>
+        <ServicePrice>14500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>ТОП-инструктор кат. А (2 часа)</ServiceTitle>
-        <ServicePrice>18000</ServicePrice>
+        <ServicePrice>19500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Детская школа (3ч со снаряжением)</ServiceTitle>
-        <ServicePrice>8000</ServicePrice>
+        <ServicePrice>8800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -411,11 +411,11 @@
 • Снимаем короткий видеоразбор на склоне; ставим с нуля взрослых, пары и детей от 6 лет.
 • Выгодные пакеты на 3 и 5 дней со сниженной стоимостью часа.
 
-Тарифы — Курорт Красная Поляна (Базовый сезон):
-• Индивидуально (1 чел.): 1ч — 5 000 ₽, 2ч — 9 500 ₽, пакет 3 дня×2ч — 24 300 ₽.
-• Вдвоём (2 чел.): 1ч — 7 000 ₽, 2ч — 12 500 ₽.
-• Вечернее катание (2ч): 1 чел. — 8 000 ₽, 2 чел. — 10 500 ₽.
-• Группа от 3 чел.: от 2 700 ₽/ч с чел.; «Учись катать» (2ч) — 5 250 ₽.
+Тарифы — Курорт Красная Поляна (Пиковый сезон):
+• Индивидуально (1 чел.): 1ч — 5 800 ₽, 2ч — 10 900 ₽, пакет 3 дня×2ч — 27 000 ₽.
+• Вдвоём (2 чел.): 1ч — 7 900 ₽, 2ч — 14 000 ₽.
+• Вечернее катание (2ч): 1 чел. — 8 900 ₽, 2 чел. — 11 800 ₽.
+• Группа от 3 чел.: от 2 900 ₽/ч с чел.; «Учись катать» (2ч) — 5 700 ₽.
 
 Выгода для гостей «Белый Склон» (расчёт сметы — бесплатно):
 • Партнёрские отели 5★ в красной поляне и эсто-садке: скидка 5% с инструктором, 5% с прокатом и максимальные 10% при заказе вместе.
@@ -436,34 +436,34 @@
       </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
-        <ServicePrice>2700</ServicePrice>
+        <ServicePrice>2900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
-        <ServicePrice>9500</ServicePrice>
+        <ServicePrice>10900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
-        <ServicePrice>12500</ServicePrice>
+        <ServicePrice>14000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Вечернее катание (2 часа)</ServiceTitle>
-        <ServicePrice>8000</ServicePrice>
+        <ServicePrice>8900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -524,11 +524,11 @@
 — Доступны уроки 1 на 1, парные для двоих и вечерние тренировки на свежем вельвете.
 — Разбираем технику по видео прямо на склоне; занимаемся со взрослыми и детьми от 6 лет.
 
-Тарифы — Курорт Красная Поляна (Базовый сезон):
-• Индивидуально (1 чел.): 1ч — 5 000 ₽, 2ч — 9 500 ₽, пакет 3 дня×2ч — 24 300 ₽.
-• Вдвоём (2 чел.): 1ч — 7 000 ₽, 2ч — 12 500 ₽.
-• Вечернее катание (2ч): 1 чел. — 8 000 ₽, 2 чел. — 10 500 ₽.
-• Группа от 3 чел.: от 2 700 ₽/ч с чел.; «Учись катать» (2ч) — 5 250 ₽.
+Тарифы — Курорт Красная Поляна (Пиковый сезон):
+• Индивидуально (1 чел.): 1ч — 5 800 ₽, 2ч — 10 900 ₽, пакет 3 дня×2ч — 27 000 ₽.
+• Вдвоём (2 чел.): 1ч — 7 900 ₽, 2ч — 14 000 ₽.
+• Вечернее катание (2ч): 1 чел. — 8 900 ₽, 2 чел. — 11 800 ₽.
+• Группа от 3 чел.: от 2 900 ₽/ч с чел.; «Учись катать» (2ч) — 5 700 ₽.
 
 Как занятия окупаются за счёт наших партнёрских скидок:
 • Партнёрские отели 5★ в красной поляне и эсто-садке: −5% с инструктором, −5% с прокатом, −10% при заказе вместе.
@@ -549,34 +549,34 @@
       </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
-        <ServicePrice>2700</ServicePrice>
+        <ServicePrice>2900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
-        <ServicePrice>9500</ServicePrice>
+        <ServicePrice>10900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
-        <ServicePrice>12500</ServicePrice>
+        <ServicePrice>14000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Вечернее катание (2 часа)</ServiceTitle>
-        <ServicePrice>8000</ServicePrice>
+        <ServicePrice>8900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -637,11 +637,11 @@
 • От индивидуальных часов до Про-инструкторов и закрытых мини-групп для компании.
 • Бесплатно поможем подобрать правильную ростовку доски и жёсткость ботинок до старта.
 
-Тарифы — Газпром Поляна (Лаура / Альпика) (Базовый сезон):
-• Индивидуально (1 чел.): 1ч — 6 200 ₽, 2ч — 10 500 ₽, пакет 3 урока — 30 000 ₽.
-• Вдвоём (2 чел., 2ч): 13 000 ₽.
-• Про-инструктор (2ч): 13 000 ₽ (1 чел.) / 15 000 ₽ (2 чел.); ТОП кат. А — от 18 000 ₽.
-• Группа от 3 чел.: от 2 400 ₽/ч с чел.; Детская школа (3ч со снаряжением) — 8 000 ₽.
+Тарифы — Газпром Поляна (Лаура / Альпика) (Пиковый сезон):
+• Индивидуально (1 чел.): 1ч — 6 800 ₽, 2ч — 11 500 ₽, пакет 3 урока — 33 000 ₽.
+• Вдвоём (2 чел., 2ч): 14 500 ₽.
+• Про-инструктор (2ч): 14 500 ₽ (1 чел.) / 16 500 ₽ (2 чел.); ТОП кат. А — от 19 500 ₽.
+• Группа от 3 чел.: от 2 700 ₽/ч с чел.; Детская школа (3ч со снаряжением) — 8 800 ₽.
 
 Бонусы для наших учеников в Красной Поляне и Эсто-Садке:
 • Скидка на партнёрские отели 5★ в Красной Поляне и Эсто-Садке: 5% при уроке с тренером, 5% при прокате, и полные 10% при бронировании вместе.
@@ -662,41 +662,41 @@
       </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
-        <ServicePrice>2400</ServicePrice>
+        <ServicePrice>2700</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>6200</ServicePrice>
+        <ServicePrice>6800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Индивидуально (2 часа)</ServiceTitle>
-        <ServicePrice>10500</ServicePrice>
+        <ServicePrice>11500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Парное занятие (2 чел., 2 часа)</ServiceTitle>
-        <ServicePrice>13000</ServicePrice>
+        <ServicePrice>14500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>ТОП-инструктор кат. А (2 часа)</ServiceTitle>
-        <ServicePrice>18000</ServicePrice>
+        <ServicePrice>19500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Детская школа (3ч со снаряжением)</ServiceTitle>
-        <ServicePrice>8000</ServicePrice>
+        <ServicePrice>8800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -756,10 +756,10 @@
 • В команде есть добрые инструкторы-девушки и мужчины с опытом работы именно с детьми от 6 лет.
 • Пришлём фото/видео первых успехов ребёнка; можно взять параллельно тренера для родителей.
 
-Тарифы на детское обучение 6+ (Базовый сезон):
-• Курорт Красная Поляна: 1 час — 5 000 ₽, 2 часа — 9 500 ₽; мини-группа от 2 700 ₽/ч с чел.
-• Газпром Поляна: 1 час — 6 200 ₽; детская школа (3 часа со снаряжением!) — 8 000 ₽.
-• Роза Хутор: 1 час — 6 200 ₽, 2 часа — 10 900 ₽.
+Тарифы на детское обучение 6+ (Пиковый сезон):
+• Курорт Красная Поляна: 1 час — 5 800 ₽, 2 часа — 10 900 ₽; мини-группа от 2 900 ₽/ч с чел.
+• Газпром Поляна: 1 час — 6 800 ₽; детская школа (3 часа со снаряжением!) — 8 800 ₽.
+• Роза Хутор: 1 час — 7 000 ₽, 2 часа — 12 200 ₽.
 
 Выгода для гостей «Белый Склон» (расчёт сметы — бесплатно):
 • Партнёрские отели 5★ в красной поляне и эсто-садке: скидка 5% с инструктором, 5% с прокатом и максимальные 10% при заказе вместе.
@@ -780,34 +780,34 @@
       </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
-        <ServicePrice>2700</ServicePrice>
+        <ServicePrice>2900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Детский инструктор 6+ КП (2 часа)</ServiceTitle>
-        <ServicePrice>9500</ServicePrice>
+        <ServicePrice>10900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Детский инструктор 6+ Газпром/Роза (1ч)</ServiceTitle>
-        <ServicePrice>6200</ServicePrice>
+        <ServicePrice>6800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Детская школа Газпром (3ч со снаряжением)</ServiceTitle>
-        <ServicePrice>8000</ServicePrice>
+        <ServicePrice>8800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -866,11 +866,11 @@
 — Личный гид на весь день берёт на себя логистику катания, маршруты и лучшие видовые рестораны.
 — Полная конфиденциальность, гибкий график и понятный расчёт заранее без скрытых доплат.
 
-Тарифы — Роза Хутор (ВИП) (Базовый сезон):
-• ВИП-инструктор (1 чел.): 2ч — 13 400 ₽, 3ч — 19 900 ₽; профи-карвинг (2ч) — 15 900 ₽.
-• Для двоих (2ч): 17 200 ₽; для троих (2ч) — 19 800 ₽.
-• Личный гид на весь день: 42 500 ₽ (доп. гость +11 000 ₽).
-• Групповой ВИП от 4 чел. (2ч): 5 500 ₽/чел.
+Тарифы — Роза Хутор (ВИП) (Пиковый сезон):
+• ВИП-инструктор (1 чел.): 2ч — 14 900 ₽, 3ч — 21 400 ₽; профи-карвинг (2ч) — 19 200 ₽.
+• Для двоих (2ч): 19 000 ₽; для троих (2ч) — 21 900 ₽.
+• Личный гид на весь день: 47 500 ₽ (доп. гость +11 000 ₽).
+• Групповой ВИП от 4 чел. (2ч): 7 000 ₽/чел.
 
 Бонусы для наших учеников в Красной Поляне и Эсто-Садке:
 • Скидка на партнёрские отели 5★ в Красной Поляне и Эсто-Садке: 5% при уроке с тренером, 5% при прокате, и полные 10% при бронировании вместе.
@@ -892,35 +892,35 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>ВИП-занятие 1 чел. (2 часа)</ServiceTitle>
-        <ServicePrice>13400</ServicePrice>
+        <ServicePrice>14900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>ВИП-техника / карвинг (2 часа)</ServiceTitle>
-        <ServicePrice>15900</ServicePrice>
+        <ServicePrice>19200</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>ВИП-занятие 2 чел. (2 часа)</ServiceTitle>
-        <ServicePrice>17200</ServicePrice>
+        <ServicePrice>19000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Личный гид на весь день</ServiceTitle>
-        <ServicePrice>42500</ServicePrice>
+        <ServicePrice>47500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Групповое ВИП-занятие от 4 чел. (2ч)</ServiceTitle>
-        <ServicePrice>5500</ServicePrice>
+        <ServicePrice>7000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -981,10 +981,10 @@
 • Снимаем короткие проезды и сразу показываем разбор ошибок на экране + в мороз делаем паузы в тепле.
 • Подбираем тренера-мужчину или девушку; обучаем взрослых и детей от 6 лет.
 
-Актуальные тарифы в Шерегеше (Базовый сезон):
-• Индивидуально (взрослые и дети от 6 лет, от 1 часа): от 5 000 ₽/час.
-• Мини-группа (2 часа, один уровень): вдвоём — 12 000 ₽, втроём — 16 000 ₽, вчетвером — 19 000 ₽ (от 2 375 ₽/ч с чел.).
-• Фрирайд с гидом — от 5 000 ₽/час; фристайл — от 5 500 ₽/час; личный гид — от 20 000 ₽.
+Актуальные тарифы в Шерегеше (Пиковый сезон):
+• Индивидуально (взрослые и дети от 6 лет, от 1 часа): от 5 500 ₽/час.
+• Мини-группа (2 часа, один уровень): вдвоём — 13 000 ₽, втроём — 17 500 ₽, вчетвером — 21 000 ₽ (от 2 625 ₽/ч с чел.).
+• Фрирайд с гидом — от 5 500 ₽/час; фристайл — от 6 000 ₽/час; личный гид — от 22 000 ₽.
 • Дополнительно доступны выезды на снегоходах (Крест, Верблюды, пухляк Утуи) — от 6 000 ₽/час за весь снегоход (1–2 чел.).
 
 Напишите в чат даты поездки, сектор и ваш уровень — за 5 минут закрепим за вами инструктора по лыжам в Шерегеше!</Description>
@@ -1000,41 +1000,41 @@
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
-        <ServicePrice>2375</ServicePrice>
+        <ServicePrice>2625</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Занятие вдвоём (2 часа)</ServiceTitle>
-        <ServicePrice>12000</ServicePrice>
+        <ServicePrice>13000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Компания 3–4 чел. (2 часа)</ServiceTitle>
-        <ServicePrice>16000</ServicePrice>
+        <ServicePrice>17500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Фрирайд с гидом НЛИ (1 час)</ServiceTitle>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Личный гид (встреча в отеле)</ServiceTitle>
-        <ServicePrice>20000</ServicePrice>
+        <ServicePrice>22000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -1095,10 +1095,10 @@
 3. Для продолжающих — резаный карвинг, исправление «закатанных» ошибок, выход в мягкий снег.
 4. Короткий видеоразбор на склоне; обучаем взрослых и детей от 6 лет.
 
-Актуальные тарифы в Шерегеше (Базовый сезон):
-• Индивидуально (взрослые и дети от 6 лет, от 1 часа): от 5 000 ₽/час.
-• Мини-группа (2 часа, один уровень): вдвоём — 12 000 ₽, втроём — 16 000 ₽, вчетвером — 19 000 ₽ (от 2 375 ₽/ч с чел.).
-• Фрирайд с гидом — от 5 000 ₽/час; фристайл — от 5 500 ₽/час; личный гид — от 20 000 ₽.
+Актуальные тарифы в Шерегеше (Пиковый сезон):
+• Индивидуально (взрослые и дети от 6 лет, от 1 часа): от 5 500 ₽/час.
+• Мини-группа (2 часа, один уровень): вдвоём — 13 000 ₽, втроём — 17 500 ₽, вчетвером — 21 000 ₽ (от 2 625 ₽/ч с чел.).
+• Фрирайд с гидом — от 5 500 ₽/час; фристайл — от 6 000 ₽/час; личный гид — от 22 000 ₽.
 • Дополнительно доступны выезды на снегоходах (Крест, Верблюды, пухляк Утуи) — от 6 000 ₽/час за весь снегоход (1–2 чел.).
 
 Пишите в сообщения даты приезда, сектор и опыт на сноуборде — оперативно подберём свободного инструктора!</Description>
@@ -1114,41 +1114,41 @@
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
-        <ServicePrice>2375</ServicePrice>
+        <ServicePrice>2625</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Занятие вдвоём (2 часа)</ServiceTitle>
-        <ServicePrice>12000</ServicePrice>
+        <ServicePrice>13000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Компания 3–4 чел. (2 часа)</ServiceTitle>
-        <ServicePrice>16000</ServicePrice>
+        <ServicePrice>17500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Фрирайд с гидом НЛИ (1 час)</ServiceTitle>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Личный гид (встреча в отеле)</ServiceTitle>
-        <ServicePrice>20000</ServicePrice>
+        <ServicePrice>22000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -1208,11 +1208,11 @@
 • Пологие безопасные выкаты Сектора А и Сектора Е; в команде есть добрые инструкторы-девушки и мужчины.
 • Пришлём родителям видео первых спусков; можно параллельно взять тренера для мамы и папы.
 
-Тарифы на детское и семейное обучение 6+ (Базовый сезон):
-• Детский инструктор 1 на 1 (от 6 лет, от 1 часа; в мороз с паузами в тепле): от 5 000 ₽/час.
-• Вдвоём (2 часа, братья/сёстры или родитель + ребёнок): 12 000 ₽ (3 000 ₽/ч с чел.).
-• Семейная мини-группа (2 часа): 3 чел. — 16 000 ₽, 4 чел. — 19 000 ₽.
-• Личный гид для всей семьи (встреча в отеле, подбор снаряжения и склонов): от 20 000 ₽.
+Тарифы на детское и семейное обучение 6+ (Пиковый сезон):
+• Детский инструктор 1 на 1 (от 6 лет, от 1 часа; в мороз с паузами в тепле): от 5 500 ₽/час.
+• Вдвоём (2 часа, братья/сёстры или родитель + ребёнок): 13 000 ₽ (3 000 ₽/ч с чел.).
+• Семейная мини-группа (2 часа): 3 чел. — 17 500 ₽, 4 чел. — 21 000 ₽.
+• Личный гид для всей семьи (встреча в отеле, подбор снаряжения и склонов): от 22 000 ₽.
 
 Напишите возраст ребёнка (от 6 лет), снаряд (лыжи/сноуборд) и даты отдыха в Шерегеше!</Description>
     <Price>1900</Price>
@@ -1227,28 +1227,28 @@
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Занятие вдвоём (2 часа, дети 6+/семья)</ServiceTitle>
-        <ServicePrice>12000</ServicePrice>
+        <ServicePrice>13000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Семейная мини-группа 3 чел. (2 часа)</ServiceTitle>
-        <ServicePrice>16000</ServicePrice>
+        <ServicePrice>17500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Личный гид для семьи (встреча в отеле)</ServiceTitle>
-        <ServicePrice>20000</ServicePrice>
+        <ServicePrice>22000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -1307,11 +1307,11 @@
 — Знаем нераскатанные поля и споты: гора Утуя, Северный/Южный Мустаг, Викторьевка, долина Тельбес, Секторы A/E/F.
 — Организуем комбо-дни: фрирайд-гид НЛИ + заброски на мощных снегоходах (1–2 райдера на машину).
 
-Тарифы на фрирайд и заброски в Шерегеше (Базовый сезон):
-• Фрирайд с гидом НЛИ (глубокий снег, чтение рельефа, лавинный брифинг): от 5 000 ₽/час.
+Тарифы на фрирайд и заброски в Шерегеше (Пиковый сезон):
+• Фрирайд с гидом НЛИ (глубокий снег, чтение рельефа, лавинный брифинг): от 5 500 ₽/час.
 • Заброска на горном снегоходе (Утуя, Мустаг, Викторьевка, Тельбес): от 6 000 ₽/час за весь снегоход (1–2 райдера).
-• Комбо «Снегоход + фрирайд-гид НЛИ»: от 11 000 ₽/час.
-• Личный гид на день (встреча в отеле и сопровождение по спотам): от 20 000 ₽.
+• Комбо «Снегоход + фрирайд-гид НЛИ»: от 11 500 ₽/час.
+• Личный гид на день (встреча в отеле и сопровождение по спотам): от 22 000 ₽.
 
 Напишите в чат даты, ваш уровень катания и сколько райдеров в группе — соберём мощный фрирайд-день в Шерегеше!</Description>
     <Price>1900</Price>
@@ -1327,7 +1327,7 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Фрирайд с гидом НЛИ (1 час)</ServiceTitle>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
@@ -1341,14 +1341,14 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Комбо: снегоход + фрирайд-гид НЛИ</ServiceTitle>
-        <ServicePrice>11000</ServicePrice>
+        <ServicePrice>11500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Личный гид на день (Утуя/Мустаг/сектора)</ServiceTitle>
-        <ServicePrice>20000</ServicePrice>
+        <ServicePrice>22000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -1409,11 +1409,11 @@
 • Берём одного инструктора на 2–4 человека одного снаряда или 2 тренеров параллельно (лыжи + сноуборд).
 • Работаем в Секторах A, E и F; берём подростков и детей от 6 лет.
 
-Выгодные тарифы для пар и компаний (Базовый сезон):
-• Компания 4 чел. (2 часа) — 19 000 ₽ (всего 2 375 ₽/час с человека!).
-• Компания 3 чел. (2 часа) — 16 000 ₽ (2 666 ₽/час с человека).
-• Пара 2 чел. (2 часа) — 12 000 ₽ (3 000 ₽/час с человека).
-• Индивидуально (1 чел., от 6 лет) — от 5 000 ₽/час.
+Выгодные тарифы для пар и компаний (Пиковый сезон):
+• Компания 4 чел. (2 часа) — 21 000 ₽ (всего 2 625 ₽/час с человека!).
+• Компания 3 чел. (2 часа) — 17 500 ₽ (2 916 ₽/час с человека).
+• Пара 2 чел. (2 часа) — 13 000 ₽ (3 250 ₽/час с человека).
+• Индивидуально (1 чел., от 6 лет) — от 5 500 ₽/час.
 
 Напишите, сколько вас человек, снаряд и даты — рассчитаем точную стоимость на каждого и закрепим удобное окно!</Description>
     <Price>1900</Price>
@@ -1428,34 +1428,34 @@
       </Service>
       <Service>
         <ServiceName>Групповое занятие</ServiceName>
-        <ServicePrice>2375</ServicePrice>
+        <ServicePrice>2625</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Занятие вдвоём (2 часа, один уровень)</ServiceTitle>
-        <ServicePrice>12000</ServicePrice>
+        <ServicePrice>13000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Компания 3 чел. (2 часа)</ServiceTitle>
-        <ServicePrice>16000</ServicePrice>
+        <ServicePrice>17500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Компания 4 чел. (2 часа)</ServiceTitle>
-        <ServicePrice>19000</ServicePrice>
+        <ServicePrice>21000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
@@ -1513,10 +1513,10 @@
 • Личный гид на день: встреча прямо в вашем отеле, помощь с подбором инвентаря, видеоразбор карвинга и лучшие локации всех секторов.
 • По запросу дополняем день снегоходными забросками в свежий пухляк Утуи и Мустага.
 
-Тарифы на фристайл и гида в Шерегеше (Базовый сезон):
-• Фристайл в сноупарке (кикеры, боксы, рейлы, олли, вращения): от 5 500 ₽/час.
-• Личный гид (встреча в отеле, логистика и лучшие трассы всех секторов): от 20 000 ₽.
-• Индивидуальная постановка карвинга/техники: от 5 000 ₽/час.
+Тарифы на фристайл и гида в Шерегеше (Пиковый сезон):
+• Фристайл в сноупарке (кикеры, боксы, рейлы, олли, вращения): от 6 000 ₽/час.
+• Личный гид (встреча в отеле, логистика и лучшие трассы всех секторов): от 22 000 ₽.
+• Индивидуальная постановка карвинга/техники: от 5 500 ₽/час.
 • По запросу подключаем снегоходные заброски (от 6 000 ₽/час за весь снегоход, 1–2 чел.).
 
 Расскажите в чате о вашем опыте и целях — подберём сильного фристайл-тренера или Личного гида под ваши даты.</Description>
@@ -1533,20 +1533,20 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Фристайл в сноупарке (1 час)</ServiceTitle>
-        <ServicePrice>5500</ServicePrice>
+        <ServicePrice>6000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Индивидуальные занятия</ServiceName>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Личный гид (встреча в отеле)</ServiceTitle>
-        <ServicePrice>20000</ServicePrice>
+        <ServicePrice>22000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -1609,14 +1609,14 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Инструктор НЛИ (1 час, без очередей)</ServiceTitle>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Парное занятие НЛИ (2 чел., 2 часа)</ServiceTitle>
-        <ServicePrice>12500</ServicePrice>
+        <ServicePrice>14000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -1671,21 +1671,21 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Инструктор НЛИ (1 час, без очередей)</ServiceTitle>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Парное занятие НЛИ (2 чел., 2 часа)</ServiceTitle>
-        <ServicePrice>12500</ServicePrice>
+        <ServicePrice>14000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Детская школа Газпром (3ч со снаряжением)</ServiceTitle>
-        <ServicePrice>8000</ServicePrice>
+        <ServicePrice>8800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -1740,14 +1740,14 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Инструктор НЛИ (1 час, без очередей)</ServiceTitle>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>5800</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Парное занятие НЛИ (2 чел., 2 часа)</ServiceTitle>
-        <ServicePrice>12500</ServicePrice>
+        <ServicePrice>14000</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -1779,9 +1779,9 @@
 
 Форматы и ориентиры стоимости:
 • Заброска на горном снегоходе (Утуя, Северный/Южный Мустаг, Викторьевка, долина Тельбес) — от 6 000 ₽/час за весь снегоход (1–2 райдера).
-• Комбо «Снегоход + фрирайд-гид НЛИ» (чтение рельефа, безопасные линии, лавинный брифинг) — от 11 000 ₽/час.
+• Комбо «Снегоход + фрирайд-гид НЛИ» (чтение рельефа, безопасные линии, лавинный брифинг) — от 11 500 ₽/час.
 • Утренние рассветные выезды за первым свежим пухляком и закатные фото-спуски; топливо и тёплая экипировка входят в цену.
-• Также проводим обучение на трассах и в пухляке с инструкторами НЛИ (Секторы A / E / F) — от 5 000 ₽/час.
+• Также проводим обучение на трассах и в пухляке с инструкторами НЛИ (Секторы A / E / F) — от 5 500 ₽/час.
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Напишите в чат даты, число райдеров и нужен ли фрирайд-гид — рассчитаем точную стоимость и закрепим технику заранее!</Description>
@@ -1810,7 +1810,7 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Комбо: снегоход + фрирайд-гид НЛИ</ServiceTitle>
-        <ServicePrice>11000</ServicePrice>
+        <ServicePrice>11500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
@@ -1844,8 +1844,8 @@
 Направления и ориентиры стоимости:
 • Обзорная экскурсия (Поклонный крест на горе Курган, скалы Верблюды, Око Шории, тайга) — от 6 000 ₽/час за весь снегоход (1–2 чел., дети от 6 лет).
 • Выезды на рассвет и закат на смотровые точки (Поклонный крест, Верблюды, Око Шории) — яркие фото и тишина гор без толп.
-• Фрирайд-заброски в целину (Утуя, Мустаг, Викторьевка) — от 6 000 ₽/час за снегоход, с гидом НЛИ — от 11 000 ₽/час.
-• Инструкторы НЛИ (лыжи и сноуборд, Секторы A / E / F, 6+) — от 5 000 ₽/час; вдвоём 2ч — 12 000 ₽.
+• Фрирайд-заброски в целину (Утуя, Мустаг, Викторьевка) — от 6 000 ₽/час за снегоход, с гидом НЛИ — от 11 500 ₽/час.
+• Инструкторы НЛИ (лыжи и сноуборд, Секторы A / E / F, 6+) — от 5 500 ₽/час; вдвоём 2ч — 13 000 ₽.
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Напишите желаемый день, маршрут и количество гостей — оперативно сориентируем по свободным окнам и цене!</Description>
@@ -1909,8 +1909,8 @@
 Направления и ориентиры стоимости:
 • Обзорная экскурсия (Поклонный крест на горе Курган, скалы Верблюды, Око Шории, тайга) — от 6 000 ₽/час за весь снегоход (1–2 чел., дети от 6 лет).
 • Выезды на рассвет и закат на смотровые точки (Поклонный крест, Верблюды, Око Шории) — яркие фото и тишина гор без толп.
-• Фрирайд-заброски в целину (Утуя, Мустаг, Викторьевка) — от 6 000 ₽/час за снегоход, с гидом НЛИ — от 11 000 ₽/час.
-• Инструкторы НЛИ (лыжи и сноуборд, Секторы A / E / F, 6+) — от 5 000 ₽/час; вдвоём 2ч — 12 000 ₽.
+• Фрирайд-заброски в целину (Утуя, Мустаг, Викторьевка) — от 6 000 ₽/час за снегоход, с гидом НЛИ — от 11 500 ₽/час.
+• Инструкторы НЛИ (лыжи и сноуборд, Секторы A / E / F, 6+) — от 5 500 ₽/час; вдвоём 2ч — 13 000 ₽.
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Пришлите в сообщения дату и сколько вас человек — подберём лучшее светлое окно под ясную погоду!</Description>
@@ -1975,7 +1975,7 @@
 • Прогулка на туристическом снегоходе с гидом-водителем — от 6 000 ₽/час за весь снегоход (1–2 чел., при желании подключаем мягкие крытые сани для всей семьи; топливо и тёплая экипировка включены).
 • Доступны красивые семейные выезды на рассвет и закат с комфортным темпом и паузами на фото.
 • Точная цена зависит от длительности и маршрута — рассчитаем за 5 минут в чате.
-• Дополнительно подберём детского или семейного тренера НЛИ на лыжи/сноуборд (6+) — от 5 000 ₽/час, парные 2ч от 12 000 ₽.
+• Дополнительно подберём детского или семейного тренера НЛИ на лыжи/сноуборд (6+) — от 5 500 ₽/час, парные 2ч от 13 000 ₽.
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Напишите возраст детей (от 6 лет), дату и желаемую длительность прогулки — сразу рассчитаем семейный выезд!</Description>
@@ -2037,8 +2037,8 @@
 Направления и ориентиры стоимости:
 • Обзорная экскурсия (Поклонный крест на горе Курган, скалы Верблюды, Око Шории, тайга) — от 6 000 ₽/час за весь снегоход (1–2 чел., дети от 6 лет).
 • Выезды на рассвет и закат на смотровые точки (Поклонный крест, Верблюды, Око Шории) — яркие фото и тишина гор без толп.
-• Фрирайд-заброски в целину (Утуя, Мустаг, Викторьевка) — от 6 000 ₽/час за снегоход, с гидом НЛИ — от 11 000 ₽/час.
-• Инструкторы НЛИ (лыжи и сноуборд, Секторы A / E / F, 6+) — от 5 000 ₽/час; вдвоём 2ч — 12 000 ₽.
+• Фрирайд-заброски в целину (Утуя, Мустаг, Викторьевка) — от 6 000 ₽/час за снегоход, с гидом НЛИ — от 11 500 ₽/час.
+• Инструкторы НЛИ (лыжи и сноуборд, Секторы A / E / F, 6+) — от 5 500 ₽/час; вдвоём 2ч — 13 000 ₽.
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Отправьте в чат время приезда из Таштагола и количество гостей — закрепим технику под ваш график!</Description>
@@ -2100,9 +2100,9 @@
 
 Форматы и ориентиры стоимости:
 • Заброска на горном снегоходе (Утуя, Северный/Южный Мустаг, Викторьевка, долина Тельбес) — от 6 000 ₽/час за весь снегоход (1–2 райдера).
-• Комбо «Снегоход + фрирайд-гид НЛИ» (чтение рельефа, безопасные линии, лавинный брифинг) — от 11 000 ₽/час.
+• Комбо «Снегоход + фрирайд-гид НЛИ» (чтение рельефа, безопасные линии, лавинный брифинг) — от 11 500 ₽/час.
 • Утренние рассветные выезды за первым свежим пухляком и закатные фото-спуски; топливо и тёплая экипировка входят в цену.
-• Также проводим обучение на трассах и в пухляке с инструкторами НЛИ (Секторы A / E / F) — от 5 000 ₽/час.
+• Также проводим обучение на трассах и в пухляке с инструкторами НЛИ (Секторы A / E / F) — от 5 500 ₽/час.
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Напишите даты прилёта или выезда из Новокузнецка и число участников — закрепим снегоходы заранее!</Description>
@@ -2131,7 +2131,7 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Комбо: снегоход + фрирайд-гид НЛИ</ServiceTitle>
-        <ServicePrice>11000</ServicePrice>
+        <ServicePrice>11500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
@@ -2164,8 +2164,8 @@
 Направления и ориентиры стоимости:
 • Обзорная экскурсия (Поклонный крест на горе Курган, скалы Верблюды, Око Шории, тайга) — от 6 000 ₽/час за весь снегоход (1–2 чел., дети от 6 лет).
 • Выезды на рассвет и закат на смотровые точки (Поклонный крест, Верблюды, Око Шории) — яркие фото и тишина гор без толп.
-• Фрирайд-заброски в целину (Утуя, Мустаг, Викторьевка) — от 6 000 ₽/час за снегоход, с гидом НЛИ — от 11 000 ₽/час.
-• Инструкторы НЛИ (лыжи и сноуборд, Секторы A / E / F, 6+) — от 5 000 ₽/час; вдвоём 2ч — 12 000 ₽.
+• Фрирайд-заброски в целину (Утуя, Мустаг, Викторьевка) — от 6 000 ₽/час за снегоход, с гидом НЛИ — от 11 500 ₽/час.
+• Инструкторы НЛИ (лыжи и сноуборд, Секторы A / E / F, 6+) — от 5 500 ₽/час; вдвоём 2ч — 13 000 ₽.
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Пишите в чат даты вашей поездки из Кемерово и состав группы — быстро посчитаем маршрут!</Description>
@@ -2227,9 +2227,9 @@
 
 Форматы и ориентиры стоимости:
 • Заброска на горном снегоходе (Утуя, Северный/Южный Мустаг, Викторьевка, долина Тельбес) — от 6 000 ₽/час за весь снегоход (1–2 райдера).
-• Комбо «Снегоход + фрирайд-гид НЛИ» (чтение рельефа, безопасные линии, лавинный брифинг) — от 11 000 ₽/час.
+• Комбо «Снегоход + фрирайд-гид НЛИ» (чтение рельефа, безопасные линии, лавинный брифинг) — от 11 500 ₽/час.
 • Утренние рассветные выезды за первым свежим пухляком и закатные фото-спуски; топливо и тёплая экипировка входят в цену.
-• Также проводим обучение на трассах и в пухляке с инструкторами НЛИ (Секторы A / E / F) — от 5 000 ₽/час.
+• Также проводим обучение на трассах и в пухляке с инструкторами НЛИ (Секторы A / E / F) — от 5 500 ₽/час.
 • По запросу подскажем проверенные шале и прокаты рядом с вашим сектором — без комиссий и наценок.
 
 Напишите в чат даты визита из Новосибирска и формат катания — закрепим снегоходы и гидов заранее!</Description>
@@ -2258,7 +2258,7 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Комбо: снегоход + фрирайд-гид НЛИ</ServiceTitle>
-        <ServicePrice>11000</ServicePrice>
+        <ServicePrice>11500</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за час</ServicePriceType>
       </Service>
