@@ -6255,4 +6255,804 @@
       <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/SH-SNW-OMS-01_4.jpg"/>
     </Images>
   </Ad>
+  <Ad>
+    <Id>AG-AVT-MSK-01</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Маркетинг и продвижение</ServiceSubtype>
+    <ServiceSubspecies>Маркетплейсы, сервисы объявлений, карты</ServiceSubspecies>
+    <Specialty>Ведение аккаунта или магазина под ключ</Specialty>
+    <Platform>
+      <Option>Авито</Option>
+    </Platform>
+    <Fieldofactivity>
+      <Option>Недвижимость и строительство</Option>
+      <Option>Хобби и отдых</Option>
+      <Option>Работа</Option>
+      <Option>Продажа и аренда авто</Option>
+      <Option>Другое</Option>
+    </Fieldofactivity>
+    <WorkExperience>4–7 лет</WorkExperience>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place>
+      <Option>Удалённо</Option>
+    </Place>
+    <WorkWith>
+      <Option>Физические лица</Option>
+      <Option>Самозанятые</Option>
+      <Option>ИП</Option>
+      <Option>ООО</Option>
+    </WorkWith>
+    <GeoOnlineAttribute>Да</GeoOnlineAttribute>
+    <Address>Москва, ул. Лесная, 7</Address>
+    <Title>Ведение Авито под ключ авитолог автозагрузка XML</Title>
+    <Description>Настрою и возьму на системное ведение ваш аккаунт Авито — не ручной выкладкой 3–5 карточек, а полноценной автоматизированной системой генерации заявок.
+
+Кому подойдёт:
+• Услуги (строительство, ремонт, спецтехника, туризм, аренда, обучение, клининг, автоуслуги).
+• Товарный бизнес и опт, которым нужен стабильный поток обращений без слива бюджета.
+
+Что делаю под ключ:
+— Парсинг ТОП-выдачи конкурентов: разбираем цены, заголовки, обложки и точки роста в вашей нише.
+— Антибан-матрица гео и услуг: масштабируем от 15 до 100+ уникальных объявлений без склейки и блокировок.
+— 4-слайдовые галереи-лендинги: делаем обложки и инфографику выгод, которые удерживают внимание и поднимают органический охват.
+— Автозагрузка XML по расписанию + настройка ставок за просмотры (CPC), дневных лимитов, автоответов и скриптов чата.
+— Прозрачная аналитика: видите цену каждого просмотра, контакта и реальную окупаемость.
+
+Форматы работы:
+• Разовый запуск системы под ключ (аудит + матрица + галереи + XML-фид) — от 25 000 ₽.
+• Ежемесячное ведение и масштабирование — от 30 000 ₽/мес (возможен формат фикс + % от результата в сильных нишах).
+
+Напишите в чат вашу нишу и город — бесплатно проведу мини-разбор выдачи и скажу, сколько заявок и по какой цене реально забирать с Авито!
+
+❤️ Добавьте объявление в Избранное, чтобы не потерять контакты и вернуться к запуску, когда будете готовы масштабировать заявки.</Description>
+    <Price>25000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Аудит ниши и конкурентов на Авито</ServiceTitle>
+        <ServicePrice>5000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Запуск системы Авито под ключ (фид + галереи)</ServiceTitle>
+        <ServicePrice>25000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Ведение и масштабирование аккаунта (в месяц)</ServiceTitle>
+        <ServicePrice>30000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AVT-MSK-01_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AVT-MSK-01_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AVT-MSK-01_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AVT-MSK-01_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>AG-AVT-SPB-01</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Маркетинг и продвижение</ServiceSubtype>
+    <ServiceSubspecies>Маркетплейсы, сервисы объявлений, карты</ServiceSubspecies>
+    <Specialty>Ведение аккаунта или магазина под ключ</Specialty>
+    <Platform>
+      <Option>Авито</Option>
+    </Platform>
+    <Fieldofactivity>
+      <Option>Недвижимость и строительство</Option>
+      <Option>Хобби и отдых</Option>
+      <Option>Для дома и дачи</Option>
+      <Option>Другое</Option>
+    </Fieldofactivity>
+    <WorkExperience>4–7 лет</WorkExperience>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place>
+      <Option>Удалённо</Option>
+    </Place>
+    <WorkWith>
+      <Option>Физические лица</Option>
+      <Option>Самозанятые</Option>
+      <Option>ИП</Option>
+      <Option>ООО</Option>
+    </WorkWith>
+    <Address>Санкт-Петербург, Лиговский пр-т, 50</Address>
+    <Title>Авитолог продвижение на Авито под ключ услуги</Title>
+    <Description>Помогаю бизнесу в сфере услуг и товаров выстроить предсказуемый поток клиентов с Авито с контролем цены каждого контакта. Работаю удалённо по Санкт-Петербургу, Москве и всей России.
+
+Почему обычное «ведение» часто сливает деньги:
+— Выкладывают 5 шаблонных карточек и включают дорогие бусты x10–x20 вместо работы над CTR и охватом.
+— Не считают стоимость контакта по каждой карточке и не дожимают «уснувшие» чаты.
+
+Как выстраиваю работу я:
+1. Провожу аудит выдачи и нахожу связки, которые дают самые дешёвые обращения.
+2. Переупаковываю карточки: 4-слайдовые галереи с понятными выгодами, честные прайс-листы, сильные первые 2 строки текста.
+3. Собираю управляемую сетку объявлений через Автозагрузку с защитой от дублей и автообновлением цен.
+4. Настраиваю быстрые скрипты переписки, автоответы и таблицу аналитики заявок, чтобы вы закрывали больше клиентов из того же трафика.
+
+Ориентиры стоимости:
+• Аудит и переупаковка аккаунта — от 15 000 ₽.
+• Запуск системы «под ключ» — от 25 000 ₽.
+• Полное ведение и оптимизация — от 30 000 ₽/мес.
+
+Отправьте в сообщения сферу вашего бизнеса и город — покажу 3 конкретные точки быстрого роста заявок!
+
+❤️ Сохраните карточку в Избранное, чтобы контакты проверенного авитолога всегда были под рукой.</Description>
+    <Price>25000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Аудит профиля и переупаковка карточек</ServiceTitle>
+        <ServicePrice>15000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Запуск сетки объявлений + Автозагрузка</ServiceTitle>
+        <ServicePrice>25000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Полное ведение аккаунта (в месяц)</ServiceTitle>
+        <ServicePrice>30000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AVT-SPB-01_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AVT-SPB-01_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AVT-SPB-01_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AVT-SPB-01_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>AG-XML-MSK-01</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Маркетинг и продвижение</ServiceSubtype>
+    <ServiceSubspecies>Маркетплейсы, сервисы объявлений, карты</ServiceSubspecies>
+    <Specialty>Регистрация, настройка магазина, первичное размещение объявлений</Specialty>
+    <Platform>
+      <Option>Авито</Option>
+    </Platform>
+    <Fieldofactivity>
+      <Option>Недвижимость и строительство</Option>
+      <Option>Хобби и отдых</Option>
+      <Option>Электроника</Option>
+      <Option>Другое</Option>
+    </Fieldofactivity>
+    <WorkExperience>4–7 лет</WorkExperience>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place>
+      <Option>Удалённо</Option>
+    </Place>
+    <WorkWith>
+      <Option>Физические лица</Option>
+      <Option>Самозанятые</Option>
+      <Option>ИП</Option>
+      <Option>ООО</Option>
+    </WorkWith>
+    <Address>Москва, Пресненская наб., 12</Address>
+    <Title>Настройка автозагрузки Авито XML фид генератор</Title>
+    <Description>Разработаю и настрою профессиональную систему Автозагрузки Авито (XML v3) для вашего бизнеса или агентства авитологов.
+
+Забудьте про ручное редактирование десятков объявлений, когда меняются цены, сезон, акции или география.
+
+Что вы получаете:
+• Единый источник данных (таблица Excel / YAML / Google Таблицы) — меняете цену или оффер в одном месте, и весь фид на 20–500 объявлений пересобирается за секунды.
+• Автоматическая генерация 4-слайдовых галерей: уникальные обложки, плашки УТП, инфографика и уникализация кадров под требования Авито.
+• Встроенный валидатор: скрипт сам проверяет длину заголовков, уникальность текстов, стоп-слова и обязательные теги до выгрузки — 0 ошибок в отчёте Автозагрузки!
+• Постоянная ссылка для автообновления по расписанию + простая инструкция для вашей команды.
+
+Стоимость:
+• Базовый XML-фид и запуск Автозагрузки (до 30 объявлений) — от 15 000 ₽.
+• Полный движок «таблица + генератор галерей + валидатор + автопубликация» — от 35 000 ₽.
+
+Напишите в чат вашу категорию на Авито и примерное количество объявлений — подскажу оптимальную архитектуру и срок сборки!
+
+❤️ Нажмите на сердечко и добавьте объявление в Избранное, чтобы не потерять готовое решение для Автозагрузки.</Description>
+    <Price>15000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Базовый XML-фид Автозагрузки (до 30 шт.)</ServiceTitle>
+        <ServicePrice>15000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Движок XML + генератор слайдов + валидатор</ServiceTitle>
+        <ServicePrice>35000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-XML-MSK-01_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-XML-MSK-01_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-XML-MSK-01_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-XML-MSK-01_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>AG-XML-KRD-01</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>Маркетинг и продвижение</ServiceSubtype>
+    <ServiceSubspecies>Маркетплейсы, сервисы объявлений, карты</ServiceSubspecies>
+    <Specialty>Регистрация, настройка магазина, первичное размещение объявлений</Specialty>
+    <Platform>
+      <Option>Авито</Option>
+    </Platform>
+    <Fieldofactivity>
+      <Option>Недвижимость и строительство</Option>
+      <Option>Хобби и отдых</Option>
+      <Option>Для дома и дачи</Option>
+      <Option>Другое</Option>
+    </Fieldofactivity>
+    <WorkExperience>4–7 лет</WorkExperience>
+    <Prepayment>Нет</Prepayment>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place>
+      <Option>Удалённо</Option>
+    </Place>
+    <WorkWith>
+      <Option>Физические лица</Option>
+      <Option>Самозанятые</Option>
+      <Option>ИП</Option>
+      <Option>ООО</Option>
+    </WorkWith>
+    <Address>Краснодарский край, Краснодар, ул. Красная, 176</Address>
+    <Title>XML фид Авито автозагрузка и генератор обложек</Title>
+    <Description>Соберу для вас собственный инструмент Автозагрузки Авито без ежемесячных подписок на сторонние сервисы — всё работает на вашем компьютере или сервере в 1 клик.
+
+Особенно полезно для:
+— Сезонного бизнеса, туризма, проката, стройки и спецтехники (когда нужно быстро менять прайсы и выходить на разные города).
+— Действующих авитологов, которые хотят вести в 3 раза больше клиентов без ручной возни в Excel и графических редакторах.
+
+Что умеет система:
+1. Собирает корректный мульти-категорийный XML-фид под официальные шаблоны Авито.
+2. Автоматически рендерит брендированные обложки и инфографику с вашими УТП.
+3. Проверяет тексты на дубли, длину заголовков и запрещённые формулировки до выгрузки.
+4. Управляет графиком выхода карточек (DateBegin) и автопереключением сезонных/акционных цен.
+
+Напишите в чат, сколько объявлений нужно выгружать и какая у вас ниша — рассчитаю стоимость и сроки за 5 минут!
+
+❤️ Сохраните карточку в Избранное, чтобы вернуться к автоматизации Авито в нужный момент.</Description>
+    <Price>15000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Настройка XML Автозагрузки по шаблонам Авито</ServiceTitle>
+        <ServicePrice>15000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Автогенератор 4-слайдовых галерей + фид</ServiceTitle>
+        <ServicePrice>35000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-XML-KRD-01_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-XML-KRD-01_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-XML-KRD-01_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-XML-KRD-01_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>AG-BOT-MSK-01</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Создание сайтов и приложений</ServiceSubspecies>
+    <Specialty>Разработка ботов</Specialty>
+    <WorkExperience>4–7 лет</WorkExperience>
+    <Place>
+      <Option>Удалённо</Option>
+    </Place>
+    <WorkWith>
+      <Option>Физические лица</Option>
+      <Option>Самозанятые</Option>
+      <Option>ИП</Option>
+      <Option>ООО</Option>
+    </WorkWith>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Prepayment>Нет</Prepayment>
+    <GeoOnlineAttribute>Да</GeoOnlineAttribute>
+    <Address>Москва, ул. Мясницкая, 24</Address>
+    <Title>Разработка ботов мессенджеров парсинг и оплаты</Title>
+    <Description>Разработаю под ключ надёжного чат-бота на Python (aiogram 3 + SQLite/PostgreSQL), который реально экономит часы ручной работы и приносит деньги.
+
+Что уже собираю и запускаю на практике:
+• Боты-парсеры и агрегаторы заявок: каждые 10–30 минут собирают целевые заказы из открытых источников, отсеивают спам/дубли и присылают чистые карточки вам в чат.
+• Платные закрытые клубы и подписки: 3-дневный тест с проверкой номера телефона, тарифы (день/неделя/месяц/VIP), приём оплат (ЮKassa, СБП, Stars), рефералка «+дни за друга» и автодожим после окончания доступа.
+• Диспетчерские боты для бригад, мастеров и курьеров: публикация заявок, отклики кнопкой, напоминания о смене и учёт маржи/выплат.
+• Боты-калькуляторы сметы и воронки продаж с записью лидов в Google Таблицы.
+
+Почему выгодно работать со мной:
+— Говорю на языке бизнеса и маржи, а не сухого ТЗ — помогаю продумать воронку, чтобы бот окупался.
+— Быстрый прототип за 2–4 дня, чистый код, автотесты и помощь с запуском на сервере 24/7.
+
+Ориентир стоимости: от 25 000 ₽ за простого бота, от 45 000 ₽ за сложную систему с парсингом/подписками/CRM.
+
+Опишите вашу задачу в 2–3 предложениях в чате — предложу готовое решение, сроки и точную цену!
+
+❤️ Добавьте объявление в Избранное, чтобы не потерять разработчика, когда созреете автоматизировать рутину.</Description>
+    <Price>25000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Бот-воронка / калькулятор заявок под ключ</ServiceTitle>
+        <ServicePrice>25000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Бот-парсер + платная подписка + рефералка</ServiceTitle>
+        <ServicePrice>45000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Диспетчерский бот с CRM и Google Таблицами</ServiceTitle>
+        <ServicePrice>55000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-BOT-MSK-01_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-BOT-MSK-01_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-BOT-MSK-01_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-BOT-MSK-01_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>AG-BOT-EKB-01</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Создание сайтов и приложений</ServiceSubspecies>
+    <Specialty>Разработка ботов</Specialty>
+    <WorkExperience>4–7 лет</WorkExperience>
+    <Place>
+      <Option>Удалённо</Option>
+    </Place>
+    <WorkWith>
+      <Option>Физические лица</Option>
+      <Option>Самозанятые</Option>
+      <Option>ИП</Option>
+      <Option>ООО</Option>
+    </WorkWith>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Prepayment>Нет</Prepayment>
+    <Address>Свердловская область, Екатеринбург, пр-т Ленина, 38</Address>
+    <Title>Создание чат ботов автоматизация заявок продаж</Title>
+    <Description>Создам чат-бота под задачи вашего бизнеса: от автоворонки с калькулятором и записью клиентов до полноценной биржи заявок с платной подпиской и контролем исполнителей.
+
+Популярные сценарии внедрения:
+1. Бот-диспетчер для строительных бригад, аутстаффинга, спецтехники, клининга и доставки.
+2. Платный бот-доступ к заявкам или контенту с автопродлением, реферальной программой и защитой от слива.
+3. Калькулятор сметы и бот-помощник для менеджеров по продажам с мгновенной выгрузкой сделок в Google Таблицы.
+4. Сборщик горячих лидов из открытых лент с умным антиспамом.
+
+Работаю прозрачно по этапам: согласовываем схему → показываю рабочий прототип → запускаем на вашем сервере → передаю полный код и инструкцию. Работаю удалённо со всей РФ.
+
+Напишите в чат, какой процесс сейчас отнимает у вас больше всего времени — посчитаю стоимость автоматизации за 10 минут!
+
+❤️ Поставьте лайк и сохраните карточку в Избранное, чтобы вернуться к запуску бота в удобный день.</Description>
+    <Price>25000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Чат-бот приёма заявок и калькулятор сметы</ServiceTitle>
+        <ServicePrice>25000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Биржа заявок с подпиской и оплатами</ServiceTitle>
+        <ServicePrice>45000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-BOT-EKB-01_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-BOT-EKB-01_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-BOT-EKB-01_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-BOT-EKB-01_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>AG-AI-MSK-01</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>ИИ-решения, нейросети</ServiceSubspecies>
+    <AIDirection>Разработка и внедрение ИИ-решений в бизнес</AIDirection>
+    <DevelopmentType>
+      <Option>Чат-бот</Option>
+      <Option>ИИ-ассистент</Option>
+      <Option>ИИ-агент</Option>
+      <Option>Mini App</Option>
+    </DevelopmentType>
+    <Functionality>
+      <Option>Приём и обработка заявок</Option>
+      <Option>Парсинг данных</Option>
+      <Option>Формирование отчётов и аналитики</Option>
+      <Option>Приём онлайн-оплаты</Option>
+      <Option>Рассылки и push-уведомления</Option>
+    </Functionality>
+    <Integration>
+      <Option>CRM</Option>
+      <Option>API</Option>
+      <Option>Базы данных</Option>
+      <Option>Google-сервисы</Option>
+      <Option>Платёжные системы</Option>
+      <Option>Мессенджеры</Option>
+    </Integration>
+    <PlacementPlatform>
+      <Option>Telegram</Option>
+      <Option>Сайт</Option>
+      <Option>ВКонтакте</Option>
+    </PlacementPlatform>
+    <PostInstallationSupport>Возможна</PostInstallationSupport>
+    <WorkExperience>4–7 лет</WorkExperience>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Prepayment>Нет</Prepayment>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place>
+      <Option>Удалённо</Option>
+    </Place>
+    <GeoOnlineAttribute>Да</GeoOnlineAttribute>
+    <WorkingWithAI>Да</WorkingWithAI>
+    <WorkWith>
+      <Option>Физические лица</Option>
+      <Option>Самозанятые</Option>
+      <Option>ИП</Option>
+      <Option>ООО</Option>
+    </WorkWith>
+    <Address>Москва, ул. Большая Дмитровка, 11</Address>
+    <Title>AI автоматизация бизнеса парсинг CRM и таблицы</Title>
+    <Description>Внедряю практичную автоматизацию и AI-инструменты для малого и среднего бизнеса — без переплат за тяжёлые корпоративные CRM, в которых никто не работает.
+
+Решаю конкретные денежные боли:
+• «Тонем в чатах и теряем заявки» — собираю единую панель или бота с мгновенным калькулятором ответа, статусами и напоминаниями дожима через 18–24 часа.
+• «Путаница в расчётах с партнёрами, бригадами и откатах» — делаю локальную CRM или умный табель в Excel/Google Таблицах: кто сколько вышел, кто кому должен, чистая маржа и налог считаются сами.
+• «Нужно мониторить заявки и цены конкурентов каждый день» — настраиваю автопарсер с ИИ-фильтрацией спама и выгрузкой в удобную ленту.
+• «Менеджеры долго отвечают и забывают просить отзывы» — внедряю AI-подсказки и автоматические триггеры контроля.
+
+Результат: готовый работающий инструмент под ваш процесс за 3–10 дней, без ежемесячной кабалы за лицензии.
+
+Стоимость: от 15 000 ₽ за умную таблицу/парсер, от 30 000 ₽ за комплексную мини-CRM или AI-автоматизацию.
+
+Напишите в чат, что сейчас делаете руками каждый день — предложу простой план автоматизации и бюджет!
+
+❤️ Сохраните объявление в Избранное, чтобы не потерять контакты специалиста по автоматизации.</Description>
+    <Price>30000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Умная таблица учёта маржи / парсер заявок</ServiceTitle>
+        <ServicePrice>15000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Мини-CRM + калькулятор сметы + ИИ-дожим</ServiceTitle>
+        <ServicePrice>30000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Комплексная ИИ-автоматизация отдела под ключ</ServiceTitle>
+        <ServicePrice>60000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AI-MSK-01_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AI-MSK-01_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AI-MSK-01_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AI-MSK-01_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>AG-AI-KZN-01</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Программирование, настройка CRM</ServiceSubspecies>
+    <Specialty>Программирование</Specialty>
+    <WhatServices>
+      <Option>Автоматизация</Option>
+      <Option>Разработка с нуля</Option>
+      <Option>Интеграция с внешними сервисами или API</Option>
+      <Option>Инструменты для анализа данных</Option>
+      <Option>Работа и разработка ИИ, нейронных сетей</Option>
+    </WhatServices>
+    <Specialisation>
+      <Option>Бэкенд</Option>
+      <Option>Разработка чат-ботов</Option>
+      <Option>Базы данных</Option>
+      <Option>Работа, разработка ИИ</Option>
+    </Specialisation>
+    <ProgrammingLanguages>
+      <Option>Python</Option>
+      <Option>JavaScript</Option>
+    </ProgrammingLanguages>
+    <Database>
+      <Option>SQLite</Option>
+      <Option>PostgreSQL</Option>
+    </Database>
+    <ComplexityOfProjects>
+      <Option>Простое приложение или скрипт</Option>
+      <Option>Проект средней сложности</Option>
+    </ComplexityOfProjects>
+    <WorkExperience>4–7 лет</WorkExperience>
+    <Place>
+      <Option>Удалённо</Option>
+    </Place>
+    <WorkWith>
+      <Option>Физические лица</Option>
+      <Option>Самозанятые</Option>
+      <Option>ИП</Option>
+      <Option>ООО</Option>
+    </WorkWith>
+    <WorkWithContract>Да</WorkWithContract>
+    <Consultations>Есть</Consultations>
+    <Prepayment>Нет</Prepayment>
+    <TechnicalSupport>Да</TechnicalSupport>
+    <WorkingWithAI>Да</WorkingWithAI>
+    <Address>Республика Татарстан, Казань, ул. Петербургская, 52</Address>
+    <Title>Автоматизация бизнеса парсинг заявок мини CRM</Title>
+    <Description>Создаю простые и надёжные системы автоматизации на Python для предпринимателей из реального сектора (услуги, стройка, спецтехника, прокат, туризм, аутстаффинг, товарный бизнес). Работаю удалённо по всей РФ.
+
+Что могу собрать для вас:
+— Парсер горячих заявок с очисткой от спама и дублей + моментальная пересылка в ваш рабочий чат.
+— Локальную веб-CRM прямо на ваш компьютер (открывается в браузере в 1 клик, база хранится у вас): калькулятор сметы, база клиентов/партнёров, контроль долгов и чистой прибыли.
+— Автоматические таблицы учёта (табели смен, учёт маржи, сверка выплат с формулами и сводками).
+— Интеграцию ИИ для разбора входящих заявок, генерации КП и автоответов.
+
+Без заумного жаргона — разбираю ваш реальный процесс и собираю инструмент, которым действительно удобно пользоваться каждый день.
+
+Напишите в сообщения вашу сферу и задачу — за 10 минут подскажу решение и ориентир по цене!
+
+❤️ Добавьте карточку в Избранное, чтобы контакты автоматизатора всегда были рядом.</Description>
+    <Price>20000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Парсер заявок / конкурентов с антиспамом</ServiceTitle>
+        <ServicePrice>20000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Локальная веб-CRM + экспорт в Excel под ключ</ServiceTitle>
+        <ServicePrice>35000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AI-KZN-01_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AI-KZN-01_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AI-KZN-01_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-AI-KZN-01_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>AG-TMA-MSK-01</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>Создание сайтов и приложений</ServiceSubspecies>
+    <Specialty>Разработка приложений</Specialty>
+    <TypesOfDevelopment>
+      <Option>Создание нового продукта</Option>
+      <Option>Интеграция с внешними сервисами</Option>
+      <Option>Дизайн интерфейса</Option>
+    </TypesOfDevelopment>
+    <Devices>
+      <Option>Смартфон</Option>
+      <Option>Другое</Option>
+    </Devices>
+    <WorkExperience>4–7 лет</WorkExperience>
+    <Place>
+      <Option>Удалённо</Option>
+    </Place>
+    <WorkWith>
+      <Option>Физические лица</Option>
+      <Option>Самозанятые</Option>
+      <Option>ИП</Option>
+      <Option>ООО</Option>
+    </WorkWith>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Prepayment>Нет</Prepayment>
+    <Address>Москва, ул. Покровка, 28</Address>
+    <Title>Разработка Mini App и веб приложений под ключ</Title>
+    <Description>Разработаю полноценное Mini App (встроенное мобильное веб-приложение) или быстрый веб-сервис под ваш бизнес, бренд или авторский проект.
+
+Почему Mini App конвертит лучше обычного сайта:
+• Клиенту не нужно ничего скачивать и вводить пароли — приложение открывается за 1 секунду прямо в мессенджере.
+• Встроенные уведомления через бота возвращают пользователей и дожимают заказы бесплатно.
+
+Что создаю под ключ:
+— Мини-магазины, каталоги услуг, аренды и онлайн-записи с корзиной и оплатой.
+— Интерактивные калькуляторы сметы, квизы, системы лояльности и виш-листы.
+— Личные кабинеты для клиентов, партнёров, сотрудников или закрытых клубов.
+— Нестандартные веб-сервисы и внутренние панели управления для команд.
+
+Стек: быстрый мобильный интерфейс + Python FastAPI + SQLite/PostgreSQL + запуск на сервере с SSL и подключением к боту.
+
+Стоимость: от 35 000 ₽ за готовый MVP под ключ.
+
+Напишите идею или задачу в чат — подскажу оптимальный функционал на первый запуск, сроки и точную смету!
+
+❤️ Добавьте объявление в Избранное, чтобы не потерять контакты для запуска вашего приложения.</Description>
+    <Price>35000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>MVP Mini App (каталог / калькулятор / запись)</ServiceTitle>
+        <ServicePrice>35000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Полноценное приложение с бэкендом и оплатой</ServiceTitle>
+        <ServicePrice>65000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-TMA-MSK-01_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-TMA-MSK-01_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-TMA-MSK-01_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-TMA-MSK-01_4.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>AG-TMA-NSK-01</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Деловые услуги</ServiceType>
+    <ServiceSubtype>IT, дизайн, тексты</ServiceSubtype>
+    <ServiceSubspecies>ИИ-решения, нейросети</ServiceSubspecies>
+    <AIDirection>Разработка и внедрение ИИ-решений в бизнес</AIDirection>
+    <DevelopmentType>
+      <Option>Mini App</Option>
+      <Option>Чат-бот</Option>
+    </DevelopmentType>
+    <Functionality>
+      <Option>Приём заказов и бронирований</Option>
+      <Option>Презентация товаров или услуг</Option>
+      <Option>Приём онлайн-оплаты</Option>
+      <Option>Рассылки и push-уведомления</Option>
+    </Functionality>
+    <Integration>
+      <Option>API</Option>
+      <Option>Базы данных</Option>
+      <Option>Платёжные системы</Option>
+      <Option>Мессенджеры</Option>
+    </Integration>
+    <PlacementPlatform>
+      <Option>Telegram</Option>
+    </PlacementPlatform>
+    <PostInstallationSupport>Возможна</PostInstallationSupport>
+    <WorkExperience>4–7 лет</WorkExperience>
+    <Consultations>Есть</Consultations>
+    <WorkWithContract>Да</WorkWithContract>
+    <Prepayment>Нет</Prepayment>
+    <TakeUrgentOrders>Да</TakeUrgentOrders>
+    <Place>
+      <Option>Удалённо</Option>
+    </Place>
+    <WorkingWithAI>Да</WorkingWithAI>
+    <WorkWith>
+      <Option>Физические лица</Option>
+      <Option>Самозанятые</Option>
+      <Option>ИП</Option>
+      <Option>ООО</Option>
+    </WorkWith>
+    <Address>Новосибирская область, Новосибирск, Красный пр-т, 50</Address>
+    <Title>Создание Mini App и ИИ ботов веб сервисов ключ</Title>
+    <Description>Соберу для вас современное Mini App или лёгкий веб-сервис с ИИ-функциями под ключ — в 2–3 раза быстрее и доступнее классических студий. Работаю удалённо по Новосибирску, Москве и всей России.
+
+Какие проекты реализую:
+1. Каталоги, прайсы и бронирование услуг прямо в смартфоне (туризм, прокат, бьюти, доставка, локальный бизнес).
+2. Приложения для команд и партнёров: табели, учёт заявок, статусы задач, расчёт комиссий.
+3. Авторские и стартап-проекты (MVP за 5–10 дней для быстрой проверки спроса на реальных пользователях).
+
+Включено в работу: проектирование экранов, разработка фронтенда и бэкенда, подключение бота, загрузка на хостинг и тестирование с телефона.
+
+Опишите задумку в чате — разложу по этапам и назову честную стоимость без скрытых доплат!
+
+❤️ Сохраните карточку в Избранное, чтобы быстро найти разработчика Mini Apps, когда решите стартовать.</Description>
+    <Price>35000</Price>
+    <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Mini App + бот-уведомления под ключ</ServiceTitle>
+        <ServicePrice>35000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Mini App + ИИ-ассистент + база данных</ServiceTitle>
+        <ServicePrice>55000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
+    </PriceList>
+    <Images>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-TMA-NSK-01_1.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-TMA-NSK-01_2.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-TMA-NSK-01_3.jpg"/>
+      <Image url="https://yafotunerewu71-sketch.github.io/bely-sklon-feed/images/AG-TMA-NSK-01_4.jpg"/>
+    </Images>
+  </Ad>
 </Ads>
