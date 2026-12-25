@@ -5337,15 +5337,23 @@
 — Прозрачная аналитика: видите цену каждого просмотра, контакта и реальную окупаемость.
 
 Форматы работы:
-• Аудит ниши, конкурентов и переупаковка стратегии — от 5 000 ₽ (мини-разбор в чате — бесплатно).
+• Экспресс-разбор 1 объявления и заголовка — от 990 ₽ (мини-разбор ниши в чате — бесплатно).
+• Аудит ниши, конкурентов и переупаковка стратегии — от 5 000 ₽.
 • Разовый запуск системы под ключ (аудит + матрица + галереи + XML-фид) — от 25 000 ₽.
 • Ежемесячное ведение и масштабирование — от 30 000 ₽/мес (возможен формат фикс + % от результата в сильных нишах).
 
 Напишите в чат вашу нишу и город — бесплатно проведу мини-разбор выдачи и скажу, сколько заявок и по какой цене реально забирать с Авито!
 
 ❤️ Добавьте объявление в Избранное, чтобы не потерять контакты и вернуться к запуску, когда будете готовы масштабировать заявки.</Description>
-    <Price>5000</Price>
+    <Price>990</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Экспресс-разбор 1 объявления и заголовка</ServiceTitle>
+        <ServicePrice>990</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Аудит ниши и конкурентов на Авито</ServiceTitle>
@@ -5424,7 +5432,8 @@
 4. Настраиваю быстрые скрипты переписки, автоответы и таблицу аналитики заявок, чтобы вы закрывали больше клиентов из того же трафика.
 
 Ориентиры стоимости:
-• Экспресс-аудит и план роста — от 4 900 ₽ (мини-разбор в чате бесплатно).
+• Разбор 1 карточки и точек роста CTR — от 990 ₽ (мини-разбор в чате бесплатно).
+• Экспресс-аудит профиля — от 4 900 ₽.
 • Переупаковка аккаунта — от 15 000 ₽.
 • Запуск системы «под ключ» — от 25 000 ₽.
 • Полное ведение и оптимизация — от 30 000 ₽/мес.
@@ -5432,8 +5441,15 @@
 Отправьте в сообщения сферу вашего бизнеса и город — покажу 3 конкретные точки быстрого роста заявок!
 
 ❤️ Сохраните карточку в Избранное, чтобы контакты проверенного авитолога всегда были под рукой.</Description>
-    <Price>4900</Price>
+    <Price>990</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор 1 карточки и рекомендации по CTR</ServiceTitle>
+        <ServicePrice>990</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Экспресс-аудит профиля и точек роста</ServiceTitle>
@@ -5515,6 +5531,7 @@
 • Постоянная ссылка для автообновления по расписанию + простая инструкция для вашей команды.
 
 Стоимость:
+• Проверка 1 позиции XML и поиск ошибки — от 990 ₽.
 • Сборка и тест XML-фида до 15 позиций — от 4 900 ₽.
 • Базовый XML-фид и запуск Автозагрузки (до 30 объявлений) — от 15 000 ₽.
 • Полный движок «таблица + генератор галерей + валидатор + автопубликация» — от 35 000 ₽.
@@ -5522,8 +5539,15 @@
 Напишите в чат вашу категорию на Авито и примерное количество объявлений — подскажу оптимальную архитектуру и срок сборки!
 
 ❤️ Нажмите на сердечко и добавьте объявление в Избранное, чтобы не потерять готовое решение для Автозагрузки.</Description>
-    <Price>4900</Price>
+    <Price>990</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Проверка 1 позиции XML и поиск ошибки</ServiceTitle>
+        <ServicePrice>990</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Сборка и тест XML-фида (до 15 позиций)</ServiceTitle>
@@ -5604,8 +5628,15 @@
 Напишите в чат, сколько объявлений нужно выгружать и какая у вас ниша — рассчитаю стоимость и сроки за 5 минут!
 
 ❤️ Сохраните карточку в Избранное, чтобы вернуться к автоматизации Авито в нужный момент.</Description>
-    <Price>4900</Price>
+    <Price>990</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор 1 ошибки отчёта Автозагрузки</ServiceTitle>
+        <ServicePrice>990</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Аудит и правка ошибок текущего XML-фида</ServiceTitle>
@@ -5674,13 +5705,20 @@
 — Говорю на языке бизнеса и маржи, а не сухого ТЗ — помогаю продумать воронку, чтобы бот окупался.
 — Быстрый прототип за 2–4 дня, чистый код, автотесты и помощь с запуском на сервере 24/7.
 
-Ориентир стоимости: от 5 000 ₽ за схему и базовый прототип, от 25 000 ₽ за простого бота, от 45 000 ₽ за сложную систему с парсингом/подписками/CRM.
+Ориентир стоимости: от 500 ₽ за разбор задачи и концепт сценария, от 5 000 ₽ за схему и прототип, от 25 000 ₽ за простого бота, от 45 000 ₽ за сложную систему с парсингом/подписками/CRM.
 
 Опишите вашу задачу в 2–3 предложениях в чате — предложу готовое решение, сроки и точную цену!
 
 ❤️ Добавьте объявление в Избранное, чтобы не потерять разработчика, когда созреете автоматизировать рутину.</Description>
-    <Price>5000</Price>
+    <Price>500</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор задачи и концепт сценария бота</ServiceTitle>
+        <ServicePrice>500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Проектирование воронки и прототип бота</ServiceTitle>
@@ -5756,8 +5794,15 @@
 Напишите в чат, какой процесс сейчас отнимает у вас больше всего времени — посчитаю стоимость автоматизации за 10 минут!
 
 ❤️ Поставьте лайк и сохраните карточку в Избранное, чтобы вернуться к запуску бота в удобный день.</Description>
-    <Price>5000</Price>
+    <Price>500</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Экспресс-оценка и схема автоворонки бота</ServiceTitle>
+        <ServicePrice>500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Базовый чат-бот заявок и сценарий воронки</ServiceTitle>
@@ -5853,13 +5898,20 @@
 
 Результат: готовый работающий инструмент под ваш процесс за 3–10 дней, без ежемесячной кабалы за лицензии.
 
-Стоимость: от 5 000 ₽ за аудит и схему системы, от 15 000 ₽ за умную таблицу/парсер, от 30 000 ₽ за комплексную мини-CRM или AI-автоматизацию.
+Стоимость: от 500 ₽ за разбор задачи, от 5 000 ₽ за карту системы, от 15 000 ₽ за умную таблицу/парсер, от 30 000 ₽ за комплексную мини-CRM или AI-автоматизацию.
 
 Напишите в чат, что сейчас делаете руками каждый день — предложу простой план автоматизации и бюджет!
 
 ❤️ Сохраните объявление в Избранное, чтобы не потерять контакты специалиста по автоматизации.</Description>
-    <Price>5000</Price>
+    <Price>500</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Экспресс-консультация по автоматизации</ServiceTitle>
+        <ServicePrice>500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Аудит процессов и карта автоматизации</ServiceTitle>
@@ -5962,8 +6014,15 @@
 Напишите в сообщения вашу сферу и задачу — за 10 минут подскажу решение и ориентир по цене!
 
 ❤️ Добавьте карточку в Избранное, чтобы контакты автоматизатора всегда были рядом.</Description>
-    <Price>5000</Price>
+    <Price>500</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Правка формулы или строки Python-скрипта</ServiceTitle>
+        <ServicePrice>500</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Python-скрипт или автоотчёт под задачу</ServiceTitle>
@@ -6042,13 +6101,20 @@
 
 Стек: быстрый мобильный интерфейс + Python FastAPI + SQLite/PostgreSQL + запуск на сервере с SSL и подключением к боту.
 
-Стоимость: от 9 900 ₽ за интерактивный прототип/демо, от 35 000 ₽ за готовый MVP под ключ.
+Стоимость: от 1 000 ₽ за оценку идеи и разбор экранов, от 9 900 ₽ за интерактивный прототип/демо, от 35 000 ₽ за готовый MVP под ключ.
 
 Напишите идею или задачу в чат — подскажу оптимальный функционал на первый запуск, сроки и точную смету!
 
 ❤️ Добавьте объявление в Избранное, чтобы не потерять контакты для запуска вашего приложения.</Description>
-    <Price>9900</Price>
+    <Price>1000</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Оценка идеи и разбор экранов Mini App</ServiceTitle>
+        <ServicePrice>1000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Прототип интерфейса и демо Mini App</ServiceTitle>
@@ -6138,8 +6204,15 @@
 Опишите задумку в чате — разложу по этапам и назову честную стоимость без скрытых доплат!
 
 ❤️ Сохраните карточку в Избранное, чтобы быстро найти разработчика Mini Apps, когда решите стартовать.</Description>
-    <Price>9900</Price>
+    <Price>1000</Price>
     <PriceList>
+      <Service>
+        <ServiceName>Своя услуга</ServiceName>
+        <ServiceTitle>Разбор ТЗ и подбор стека Mini App</ServiceTitle>
+        <ServicePrice>1000</ServicePrice>
+        <ServiceStartingPrice>Да</ServiceStartingPrice>
+        <ServicePriceType>за услугу</ServicePriceType>
+      </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Прототип экранов и архитектура Mini App</ServiceTitle>
