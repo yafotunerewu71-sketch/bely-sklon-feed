@@ -5336,11 +5336,11 @@
 — Автозагрузка XML по расписанию + настройка ставок за просмотры (CPC), дневных лимитов, автоответов и скриптов чата.
 — Прозрачная аналитика: видите цену каждого просмотра, контакта и реальную окупаемость.
 
-Форматы работы:
+Форматы работы (цены ниже рынка на запуск портфолио):
 • Экспресс-разбор 1 объявления и заголовка — от 990 ₽ (мини-разбор ниши в чате — бесплатно).
-• Аудит ниши, конкурентов и переупаковка стратегии — от 5 000 ₽.
-• Разовый запуск системы под ключ (аудит + матрица + галереи + XML-фид) — от 25 000 ₽.
-• Ежемесячное ведение и масштабирование — от 30 000 ₽/мес (возможен формат фикс + % от результата в сильных нишах).
+• Аудит ниши, конкурентов и переупаковка стратегии — от 2 900 ₽.
+• Разовый запуск системы под ключ (аудит + матрица + галереи + XML-фид) — от 14 900 ₽.
+• Ежемесячное ведение и масштабирование — от 16 900 ₽/мес (возможен формат фикс + % от результата в сильных нишах).
 
 Напишите в чат вашу нишу и город — бесплатно проведу мини-разбор выдачи и скажу, сколько заявок и по какой цене реально забирать с Авито!
 
@@ -5357,21 +5357,21 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Аудит ниши и конкурентов на Авито</ServiceTitle>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>2900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Запуск системы Авито под ключ (фид + галереи)</ServiceTitle>
-        <ServicePrice>25000</ServicePrice>
+        <ServicePrice>14900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Ведение и масштабирование аккаунта (в месяц)</ServiceTitle>
-        <ServicePrice>30000</ServicePrice>
+        <ServicePrice>16900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -5431,12 +5431,12 @@
 3. Собираю управляемую сетку объявлений через Автозагрузку с защитой от дублей и автообновлением цен.
 4. Настраиваю быстрые скрипты переписки, автоответы и таблицу аналитики заявок, чтобы вы закрывали больше клиентов из того же трафика.
 
-Ориентиры стоимости:
+Ориентиры стоимости (ниже рынка):
 • Разбор 1 карточки и точек роста CTR — от 990 ₽ (мини-разбор в чате бесплатно).
-• Экспресс-аудит профиля — от 4 900 ₽.
-• Переупаковка аккаунта — от 15 000 ₽.
-• Запуск системы «под ключ» — от 25 000 ₽.
-• Полное ведение и оптимизация — от 30 000 ₽/мес.
+• Экспресс-аудит профиля — от 2 900 ₽.
+• Переупаковка аккаунта — от 7 900 ₽.
+• Запуск системы «под ключ» — от 14 900 ₽.
+• Полное ведение и оптимизация — от 16 900 ₽/мес.
 
 Отправьте в сообщения сферу вашего бизнеса и город — покажу 3 конкретные точки быстрого роста заявок!
 
@@ -5453,28 +5453,28 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Экспресс-аудит профиля и точек роста</ServiceTitle>
-        <ServicePrice>4900</ServicePrice>
+        <ServicePrice>2900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Переупаковка карточек и галерей</ServiceTitle>
-        <ServicePrice>15000</ServicePrice>
+        <ServicePrice>7900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Запуск сетки объявлений + Автозагрузка</ServiceTitle>
-        <ServicePrice>25000</ServicePrice>
+        <ServicePrice>14900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Полное ведение аккаунта (в месяц)</ServiceTitle>
-        <ServicePrice>30000</ServicePrice>
+        <ServicePrice>16900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -5530,11 +5530,11 @@
 • Встроенный валидатор: скрипт сам проверяет длину заголовков, уникальность текстов, стоп-слова и обязательные теги до выгрузки — 0 ошибок в отчёте Автозагрузки!
 • Постоянная ссылка для автообновления по расписанию + простая инструкция для вашей команды.
 
-Стоимость:
+Стоимость (ниже рынка):
 • Проверка 1 позиции XML и поиск ошибки — от 990 ₽.
-• Сборка и тест XML-фида до 15 позиций — от 4 900 ₽.
-• Базовый XML-фид и запуск Автозагрузки (до 30 объявлений) — от 15 000 ₽.
-• Полный движок «таблица + генератор галерей + валидатор + автопубликация» — от 35 000 ₽.
+• Сборка и тест XML-фида до 15 позиций — от 2 900 ₽.
+• Базовый XML-фид и запуск Автозагрузки (до 30 объявлений) — от 7 900 ₽.
+• Полный движок «таблица + генератор галерей + валидатор + автопубликация» — от 19 900 ₽.
 
 Напишите в чат вашу категорию на Авито и примерное количество объявлений — подскажу оптимальную архитектуру и срок сборки!
 
@@ -5551,21 +5551,21 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Сборка и тест XML-фида (до 15 позиций)</ServiceTitle>
-        <ServicePrice>4900</ServicePrice>
+        <ServicePrice>2900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Базовый XML-фид Автозагрузки (до 30 шт.)</ServiceTitle>
-        <ServicePrice>15000</ServicePrice>
+        <ServicePrice>7900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Движок XML + генератор слайдов + валидатор</ServiceTitle>
-        <ServicePrice>35000</ServicePrice>
+        <ServicePrice>19900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -5640,21 +5640,21 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Аудит и правка ошибок текущего XML-фида</ServiceTitle>
-        <ServicePrice>4900</ServicePrice>
+        <ServicePrice>2900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Настройка XML Автозагрузки по шаблонам Авито</ServiceTitle>
-        <ServicePrice>15000</ServicePrice>
+        <ServicePrice>7900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Автогенератор 4-слайдовых галерей + фид</ServiceTitle>
-        <ServicePrice>35000</ServicePrice>
+        <ServicePrice>19900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -5705,7 +5705,7 @@
 — Говорю на языке бизнеса и маржи, а не сухого ТЗ — помогаю продумать воронку, чтобы бот окупался.
 — Быстрый прототип за 2–4 дня, чистый код, автотесты и помощь с запуском на сервере 24/7.
 
-Ориентир стоимости: от 500 ₽ за разбор задачи и концепт сценария, от 5 000 ₽ за схему и прототип, от 25 000 ₽ за простого бота, от 45 000 ₽ за сложную систему с парсингом/подписками/CRM.
+Ориентир стоимости (ниже рынка): от 500 ₽ за разбор задачи и концепт сценария, от 2 900 ₽ за схему и прототип, от 12 900 ₽ за простого бота, от 24 900 ₽ за сложную систему с парсингом/подписками/CRM.
 
 Опишите вашу задачу в 2–3 предложениях в чате — предложу готовое решение, сроки и точную цену!
 
@@ -5722,28 +5722,28 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Проектирование воронки и прототип бота</ServiceTitle>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>2900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Бот-воронка / калькулятор заявок под ключ</ServiceTitle>
-        <ServicePrice>25000</ServicePrice>
+        <ServicePrice>12900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Бот-парсер + платная подписка + рефералка</ServiceTitle>
-        <ServicePrice>45000</ServicePrice>
+        <ServicePrice>24900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Диспетчерский бот с CRM и Google Таблицами</ServiceTitle>
-        <ServicePrice>55000</ServicePrice>
+        <ServicePrice>29900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -5806,21 +5806,21 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Базовый чат-бот заявок и сценарий воронки</ServiceTitle>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>2900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Разработка чат-бота приёма заявок и сметы</ServiceTitle>
-        <ServicePrice>25000</ServicePrice>
+        <ServicePrice>12900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Разработка чат-бота биржи заявок и подписок</ServiceTitle>
-        <ServicePrice>45000</ServicePrice>
+        <ServicePrice>24900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -5898,7 +5898,7 @@
 
 Результат: готовый работающий инструмент под ваш процесс за 3–10 дней, без ежемесячной кабалы за лицензии.
 
-Стоимость: от 500 ₽ за разбор задачи, от 5 000 ₽ за карту системы, от 15 000 ₽ за умную таблицу/парсер, от 30 000 ₽ за комплексную мини-CRM или AI-автоматизацию.
+Стоимость (ниже рынка): от 500 ₽ за разбор задачи, от 2 900 ₽ за карту системы, от 9 900 ₽ за умную таблицу/парсер, от 16 900 ₽ за комплексную мини-CRM или AI-автоматизацию.
 
 Напишите в чат, что сейчас делаете руками каждый день — предложу простой план автоматизации и бюджет!
 
@@ -5915,28 +5915,28 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Аудит процессов и карта автоматизации</ServiceTitle>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>2900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Умная таблица учёта маржи / парсер заявок</ServiceTitle>
-        <ServicePrice>15000</ServicePrice>
+        <ServicePrice>9900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Мини-CRM + калькулятор сметы + ИИ-дожим</ServiceTitle>
-        <ServicePrice>30000</ServicePrice>
+        <ServicePrice>16900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Комплексная ИИ-автоматизация отдела под ключ</ServiceTitle>
-        <ServicePrice>60000</ServicePrice>
+        <ServicePrice>34900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -6026,21 +6026,21 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Python-скрипт или автоотчёт под задачу</ServiceTitle>
-        <ServicePrice>5000</ServicePrice>
+        <ServicePrice>2900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Парсер заявок / конкурентов с антиспамом</ServiceTitle>
-        <ServicePrice>20000</ServicePrice>
+        <ServicePrice>9900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Локальная веб-CRM + экспорт в Excel под ключ</ServiceTitle>
-        <ServicePrice>35000</ServicePrice>
+        <ServicePrice>19900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -6101,7 +6101,7 @@
 
 Стек: быстрый мобильный интерфейс + Python FastAPI + SQLite/PostgreSQL + запуск на сервере с SSL и подключением к боту.
 
-Стоимость: от 1 000 ₽ за оценку идеи и разбор экранов, от 9 900 ₽ за интерактивный прототип/демо, от 35 000 ₽ за готовый MVP под ключ.
+Стоимость (ниже рынка): от 1 000 ₽ за оценку идеи и разбор экранов, от 4 900 ₽ за интерактивный прототип/демо, от 19 900 ₽ за готовый MVP под ключ.
 
 Напишите идею или задачу в чат — подскажу оптимальный функционал на первый запуск, сроки и точную смету!
 
@@ -6118,21 +6118,21 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Прототип интерфейса и демо Mini App</ServiceTitle>
-        <ServicePrice>9900</ServicePrice>
+        <ServicePrice>4900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Разработка MVP Mini App (каталог и запись)</ServiceTitle>
-        <ServicePrice>35000</ServicePrice>
+        <ServicePrice>19900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Разработка веб-приложения и бэкенда под ключ</ServiceTitle>
-        <ServicePrice>65000</ServicePrice>
+        <ServicePrice>34900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
@@ -6216,21 +6216,21 @@
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Прототип экранов и архитектура Mini App</ServiceTitle>
-        <ServicePrice>9900</ServicePrice>
+        <ServicePrice>4900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Mini App + бот-уведомления под ключ</ServiceTitle>
-        <ServicePrice>35000</ServicePrice>
+        <ServicePrice>19900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
       <Service>
         <ServiceName>Своя услуга</ServiceName>
         <ServiceTitle>Mini App + ИИ-ассистент + база данных</ServiceTitle>
-        <ServicePrice>55000</ServicePrice>
+        <ServicePrice>29900</ServicePrice>
         <ServiceStartingPrice>Да</ServiceStartingPrice>
         <ServicePriceType>за услугу</ServicePriceType>
       </Service>
